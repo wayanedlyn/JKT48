@@ -17,15 +17,15 @@ JKT48 merupakan grup idola asal Indonesia. Website ini dibuat untuk menyajikan i
 
 Teknologi yang digunakan akan disesuaikan dengan pengembangan proyek.
 
- 📂 Repository
+  Repository
 
 Repository ini digunakan untuk menyimpan source code, aset, dan pengembangan website JKT48.
 
- ⚠️ Disclaimer
+  Disclaimer
 
 Proyek ini merupakan proyek penggemar (fan-made) dan tidak berafiliasi secara resmi dengan JKT48 maupun manajemennya.
 
- 👨‍💻 Developer
+ Developer
 
 Wayane Edlyn
 
