@@ -1,0 +1,294 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+header {
+    background: #ff4da6;
+    padding: 15px 0;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: yellow;
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #ff4da6;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #333;
+}
+
+.breadcrumb a:hover {
+    color: #ff4da6;
+}
+
+/* Container Menu */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Button Filter */
+.btn {
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Warna tiap team */
+.semua {
+    background: #333;
+}
+
+.love {
+    background: #ff4da6;
+}
+
+.dream {
+    background: #4da6ff;
+}
+
+.passion {
+    background: #ffa64d;
+}
+
+.trainee {
+    background: #4dff88;
+}
+
+.virtual {
+    background: #9933ff;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* Member Card */
+.member-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    width: 200px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    color: #333;
+}
+
+.grad-member {
+    position: relative;
+    
+}
+
+.grad {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.hiatus {
+    background-color: #ff6b6b;
+    color: white;
+}
+.label {
+    display: inline-block;
+    background-color: #ff4d6d;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+.status {
+    font-size: 13px;
+    margin-top: 5px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.aktif {
+    background-color: #28a745;
+    color: white;
+}
+.label {
+    display: inline-block;
+    background-color: #ff4d4d;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-top: 5px;
+}
+.card {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.card {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.image-container {
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: red;
+  color: white;
+  padding: 5px 8px;
+  font-size: 11px;
+  font-weight: bold;
+}
+/* Hover card */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+footer {
+    background: linear-gradient(90deg, #111, #333);
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+    margin-top: 40px;
+    border-top: 2px solid #ff4d6d;
+}
+
+footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+
+    .nav-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .card {
+        width: 150px;
+    }
+
+    .card img {
+        height: 170px;
+    }
+.card {
+    position: relative;
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+}

@@ -1,0 +1,527 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   HEADER / NAVIGATION
+===================================================== */
+
+header {
+    width: 100%;
+    min-height: 75px;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-left .logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.nav-left h2 {
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover {
+    background: #e91e63;
+    color: white;
+}
+
+
+/* =====================================================
+   MAIN GENERASI
+===================================================== */
+
+.generasi {
+    width: 90%;
+    max-width: 1400px;
+    margin: 45px auto;
+}
+
+.generasi > h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.generasi > p {
+    text-align: center;
+    color: #666;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+
+/* =====================================================
+   GENERATION SECTION
+===================================================== */
+
+.generation-section {
+    width: 90%;
+    max-width: 1400px;
+    margin: 45px auto;
+}
+
+.generation-section h3,
+.generasi > h3 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 5px;
+    border-left: 5px solid #e91e63;
+    padding-left: 12px;
+}
+
+.generation-section > p,
+.generasi > p + h3 + p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================================
+   MEMBER GRID
+===================================================== */
+
+.member-grad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card,
+.member-card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eeeeee;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover,
+.member-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================================
+   CARD IMAGE - GEN 1 & GEN 3
+===================================================== */
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    background: #eee;
+}
+
+
+/* =====================================================
+   CARD IMAGE - GEN 2
+===================================================== */
+
+.member-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    background: #eee;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.member-card:hover .member-image img {
+    transform: scale(1.05);
+}
+
+
+/* =====================================================
+   MEMBER NAME
+===================================================== */
+
+.card h3,
+.member-card h3 {
+    font-size: 18px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.card p,
+.member-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 4px 0;
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.label {
+    display: inline-block;
+    padding: 5px 9px;
+    margin-top: 6px;
+    border-radius: 20px;
+    font-size: 11px !important;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+
+/* Kapten */
+
+.label-kapten {
+    background: #e91e63;
+    color: white !important;
+}
+
+
+/* Wakil */
+
+.label-wakil {
+    background: #9c27b0;
+    color: white !important;
+}
+
+
+/* Transfer */
+
+.label-transfer {
+    background: #2196f3;
+    color: white !important;
+}
+
+
+/* Ratu SSK */
+
+.label-ratu {
+    background: #fbc02d;
+    color: #222 !important;
+}
+
+
+/* Hiatus */
+
+.status-hiatus {
+    background: #ff9800;
+    color: white !important;
+}
+
+
+/* =====================================================
+   SUMMARY
+===================================================== */
+
+.summary {
+    width: 90%;
+    max-width: 1400px;
+    margin: 30px auto 60px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.summary-box {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.summary-box h4 {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.summary-box p {
+    color: #e91e63;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.summary-box.status-all {
+    grid-column: span 1;
+}
+
+.summary-box.status-all p {
+    font-size: 15px;
+    color: #444;
+}
+
+
+/* =====================================================
+   PEMISAH GENERASI
+===================================================== */
+
+.generation-section,
+.generasi > h3 {
+    scroll-margin-top: 100px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+    background: #111;
+    color: white;
+    margin-top: 70px;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.footer-container p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        justify-content: center;
+    }
+
+    .member-grad {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =====================================================
+   TABLET KECIL
+===================================================== */
+
+@media (max-width: 800px) {
+
+    .member-grad {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card img,
+    .member-image {
+        height: 260px;
+    }
+
+    .generasi > h2 {
+        font-size: 30px;
+    }
+
+    .generation-section h3,
+    .generasi > h3 {
+        font-size: 24px;
+    }
+
+    .nav-menu {
+        gap: 4px;
+    }
+
+    .nav-menu a {
+        font-size: 13px;
+        padding: 7px 9px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 550px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .nav-left {
+        justify-content: center;
+    }
+
+    .nav-left h2 {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .nav-menu a {
+        text-align: center;
+        background: #222;
+        font-size: 12px;
+    }
+
+    .generasi,
+    .generation-section {
+        width: 92%;
+    }
+
+    .generasi {
+        margin-top: 30px;
+    }
+
+    .generasi > h2 {
+        font-size: 27px;
+    }
+
+    .generasi > p {
+        font-size: 14px;
+    }
+
+    .generation-section h3,
+    .generasi > h3 {
+        font-size: 22px;
+    }
+
+    .member-grad {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card,
+    .member-card {
+        padding: 15px;
+    }
+
+    .card img,
+    .member-image {
+        height: 330px;
+    }
+
+    .summary {
+        width: 92%;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .summary-box {
+        padding: 15px 10px;
+    }
+
+    .summary-box p {
+        font-size: 21px;
+    }
+
+    .summary-box.status-all {
+        grid-column: span 2;
+    }
+
+    .summary-box.status-all p {
+        font-size: 14px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE SANGAT KECIL
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .nav-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .card img,
+    .member-image {
+        height: 300px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-box.status-all {
+        grid-column: span 1;
+    }
+}
+

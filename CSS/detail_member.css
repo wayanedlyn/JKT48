@@ -1,0 +1,103 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #fafafa;
+    color: #222;
+    padding: 40px;
+}
+
+/* Layout utama */
+section {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* KIRI (foto + nama) */
+section > div:first-child {
+    text-align: center;
+}
+
+section img {
+    width: 250px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+section p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* KANAN (detail) */
+section > div:last-child {
+    flex: 1;
+}
+
+/* Judul kanan */
+section > div:last-child h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* Garis */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+/* Info grid */
+section > div:last-child div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 30px;
+    margin-bottom: 15px;
+}
+
+section > div:last-child p {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Button */
+button {
+    padding: 10px 18px;
+    background-color: #e6002d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #c40026;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    section > div:last-child div {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Schedule - JKT48 Fan Made</title>
+
+    <link rel="stylesheet" href="../CSS/Schedule.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../HTML/index.html" class="logo">
+                <img src="../Image/logo Sister Grup 48/logo JKt48.png" alt="JKT48 Logo">
+            </a>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../HTML/index.html">Home</a></li>
+                    <li><a href="../HTML/News.html">News</a></li>
+                    <li><a href="../HTML/Schedule.html" class="active">Schedule</a></li>
+                    <li><a href="../HTML/Member.html">Member</a></li>
+                </ul>
+            </nav>
+
+            <a href="../HTML/login.html" class="login-btn">
+                <i class="fa-solid fa-circle-user"></i>
+                LOGIN
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p>JKT48 OFFICIAL INFORMATION</p>
+            <h1>UPCOMING SHOWS & EVENT</h1>
+            <span>Schedule</span>
+        </div>
+    </section>
+
+
+    <!-- FILTER SCHEDULE -->
+    <section class="filter-section">
+
+        <div class="filter-container">
+
+            <div class="filter-group">
+                <label for="month">Pilih Bulan</label>
+                <select id="month">
+                    <option value="0">Januari</option>
+                    <option value="1">Februari</option>
+                    <option value="2">Maret</option>
+                    <option value="3">April</option>
+                    <option value="4">Mei</option>
+                    <option value="5">Juni</option>
+                    <option value="6">Juli</option>
+                    <option value="7">Agustus</option>
+                    <option value="8">September</option>
+                    <option value="9">Oktober</option>
+                    <option value="10" selected>November</option>
+                    <option value="11">Desember</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="year">Pilih Tahun</label>
+                <select id="year">
+                    <option value="2025">2025</option>
+                    <option value="2026" selected>2026</option>
+                    <option value="2027">2027</option>
+                </select>
+            </div>
+
+            <div class="filter-group category-filter">
+                <label>Jenis Schedule</label>
+
+                <div class="radio-options">
+                    <label>
+                        <input type="radio" name="schedule-type" value="all" checked>
+                        Semua
+                    </label>
+
+                    <label>
+                        <input type="radio" name="schedule-type" value="show">
+                        Show
+                    </label>
+
+                    <label>
+                        <input type="radio" name="schedule-type" value="event">
+                        Event
+                    </label>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCHEDULE LIST -->
+    <main class="schedule-section">
+
+        <div class="section-title">
+            <span>JKT48 CALENDAR</span>
+            <h2>Schedule</h2>
+            <p>Temukan jadwal pertunjukan dan event JKT48.</p>
+        </div>
+
+        <div class="schedule-container" id="schedule-container">
+
+            <!-- SHOW 1 -->
+            <article class="schedule-card"
+                data-type="show"
+                data-month="10"
+                data-year="2026">
+
+                <div class="date-box">
+                    <span>01</span>
+                    <small>NOV</small>
+                </div>
+
+                <div class="schedule-info">
+                    <span class="team">Trainee</span>
+                    <span class="category show">Show</span>
+
+                    <h3>Pajama Drive</h3>
+
+                    <p class="time">
+                        <i class="fa-regular fa-clock"></i>
+                        16:00 - 18:00 WIB
+                    </p>
+                </div>
+
+                <a href="https://jkt48.com/schedule" target="_blank"
+                    class="detail-btn">Lihat Detail</a>
+            </article>
+
+
+            <!-- EVENT 1 -->
+            <article class="schedule-card"
+                data-type="event"
+                data-month="10"
+                data-year="2026">
+
+                <div class="date-box">
+                    <span>07</span>
+                    <small>NOV</small>
+                </div>
+
+                <div class="schedule-info">
+                    <span class="team">JKT48</span>
+                    <span class="category event">General</span>
+
+                    <h3>Kenangan Festival 2026</h3>
+
+                    <p class="time">
+                        <i class="fa-regular fa-calendar"></i>
+                        Jadwal mengikuti informasi penyelenggara
+                    </p>
+                </div>
+
+                <a href="https://jkt48.com/schedule" target="_blank"
+                    class="detail-btn">Lihat Detail</a>
+            </article>
+
+
+            <!-- EVENT 2 -->
+            <article class="schedule-card"
+                data-type="event"
+                data-month="10"
+                data-year="2026">
+
+                <div class="date-box">
+                    <span>08</span>
+                    <small>NOV</small>
+                </div>
+
+                <div class="schedule-info">
+                    <span class="team">Team Dream</span>
+                    <span class="category event">Event</span>
+
+                    <h3>JKT48 OFC Event: Sudden Versus #4 - Mancing Ikuzo!</h3>
+
+                    <p class="time">
+                        <i class="fa-regular fa-clock"></i>
+                        14:15 - 17:00 WIB
+                    </p>
+                </div>
+
+                <a href="https://jkt48.com/schedule" target="_blank"
+                    class="detail-btn">Lihat Detail</a>
+            </article>
+
+
+            <!-- EVENT 3 -->
+            <article class="schedule-card"
+                data-type="event"
+                data-month="10"
+                data-year="2026">
+
+                <div class="date-box">
+                    <span>21</span>
+                    <small>NOV</small>
+                </div>
+
+                <div class="schedule-info">
+                    <span class="team">JKT48</span>
+                    <span class="category event">General</span>
+
+                    <h3>ZAP FEST 2026</h3>
+
+                    <p class="time">
+                        <i class="fa-regular fa-calendar"></i>
+                        Informasi jadwal lebih lanjut
+                    </p>
+                </div>
+
+                <a href="https://jkt48.com/schedule" target="_blank"
+                    class="detail-btn">Lihat Detail</a>
+            </article>
+
+
+            <!-- EVENT 4 -->
+            <article class="schedule-card"
+                data-type="event"
+                data-month="10"
+                data-year="2026">
+
+                <div class="date-box">
+                    <span>28</span>
+                    <small>NOV</small>
+                </div>
+
+                <div class="schedule-info">
+                    <span class="team">JKT48</span>
+                    <span class="category event">General</span>
+
+                    <h3>Healix The Fest 2026 - Bali</h3>
+
+                    <p class="time">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Bali
+                    </p>
+                </div>
+
+                <a href="https://jkt48.com/schedule" target="_blank"
+                    class="detail-btn">Lihat Detail</a>
+            </article>
+
+        </div>
+
+
+        <!-- EMPTY MESSAGE -->
+        <div class="empty-schedule" id="empty-schedule" hidden>
+            <i class="fa-regular fa-calendar-xmark"></i>
+            <h3>Schedule Tidak Ditemukan</h3>
+            <p>Belum ada jadwal untuk pilihan tersebut.</p>
+        </div>
+
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+
+            <button id="prev-month">
+                <i class="fa-solid fa-chevron-left"></i>
+                Bulan Sebelumnya
+            </button>
+
+            <span id="current-period">November 2026</span>
+
+            <button id="next-month">
+                Bulan Berikutnya
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- OFFICIAL INFORMATION -->
+    <section class="official-info">
+        <div>
+            <h2>JKT48 Official Website</h2>
+            <p>
+                Kunjungi situs resmi JKT48 untuk mendapatkan informasi
+                terbaru mengenai show, event, dan aktivitas member.
+            </p>
+        </div>
+
+        <a href="https://jkt48.com/" target="_blank">
+            Kunjungi Website
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>JKT48</h2>
+                <p>JKT48 Fan Made Website</p>
+                <p>
+                    Website ini dibuat sebagai proyek pembelajaran
+                    dan bukan merupakan website resmi JKT48.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="../HTML/index.html">Home</a>
+                <a href="../HTML/News.html">News</a>
+                <a href="../HTML/Schedule.html">Schedule</a>
+                <a href="../HTML/Member.html">Member</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Official Website</h3>
+                <a href="https://jkt48.com/" target="_blank">JKT48 Official</a>
+                <a href="https://www.instagram.com/jkt48/" target="_blank">Instagram</a>
+                <a href="https://www.youtube.com/@JKT48" target="_blank">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 JKT48 Fan Made Website. Not affiliated with JKT48.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="../Javascript/Schedule.js"></script>
+
+</body>
+</html>

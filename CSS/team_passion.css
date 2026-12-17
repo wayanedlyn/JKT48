@@ -1,0 +1,523 @@
+/* =========================================
+   TEAM PASSION JKT48
+   ERA FIGHT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fff9f0, #fff2dc);
+    color: #222;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   MENU FILTER
+========================================= */
+
+.container {
+    width: 100%;
+    padding: 35px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* =========================================
+   BUTTON FILTER
+========================================= */
+
+.btn {
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Semua Member */
+
+.semua {
+    background: #292929;
+}
+
+
+/* Team Love */
+
+.love {
+    background: linear-gradient(135deg, #ff3d6e, #ff78a0);
+}
+
+
+/* Team Dream */
+
+.dream {
+    background: linear-gradient(135deg, #6c4cff, #9b7bff);
+}
+
+
+/* =========================================
+   TEAM PASSION ACTIVE
+========================================= */
+
+.passion {
+    background: linear-gradient(135deg, #ff7b00, #ffb300);
+    border: 2px solid white;
+    transform: scale(1.05);
+}
+
+
+/* Trainee */
+
+.trainee {
+    background: linear-gradient(135deg, #00a86b, #36d399);
+}
+
+
+/* JKT48 Virtual */
+
+.virtual {
+    background: linear-gradient(135deg, #009dff, #00d4ff);
+}
+
+
+/* =========================================
+   MEMBER CONTAINER
+========================================= */
+
+.member-container {
+    width: 90%;
+    max-width: 1350px;
+    margin: 10px auto 70px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 28px;
+}
+
+
+/* =========================================
+   MEMBER CARD
+========================================= */
+
+.card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 22px;
+
+    border: 1px solid rgba(255, 123, 0, 0.18);
+
+    box-shadow: 0 8px 25px rgba(255, 123, 0, 0.10);
+
+    transition: all 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(255, 123, 0, 0.22);
+}
+
+
+/* =========================================
+   LINK CARD
+========================================= */
+
+.card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+
+/* =========================================
+   MEMBER IMAGE
+========================================= */
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   MEMBER NAME
+========================================= */
+
+.card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #292929;
+
+    margin: 18px 10px 5px;
+
+    min-height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    line-height: 1.4;
+
+    transition: color 0.3s ease;
+}
+
+.card:hover h3 {
+    color: #f57c00;
+}
+
+
+/* =========================================
+   HIATUS CARD
+========================================= */
+
+.card.hiatus {
+    border: 2px solid #ff9800;
+    opacity: 0.95;
+}
+
+.card.hiatus img {
+    filter: saturate(75%);
+}
+
+
+/* =========================================
+   BADGE
+========================================= */
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    z-index: 10;
+
+    padding: 7px 14px;
+
+    border-radius: 25px;
+
+    color: white;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.7px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================
+   HIATUS BADGE
+========================================= */
+
+.badge.hiatus {
+    background: linear-gradient(135deg, #ff9800, #e65100);
+}
+
+.badge.active {
+    background-color: #28a745;
+    color: white;
+}/* =================================
+   STATISTIK STATUS TEAM
+================================= */
+
+.team-stats {
+    width: 100%;
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
+
+    box-sizing: border-box;
+}
+
+
+/* KARTU STATISTIK */
+.stat-card,
+.start-card {
+    min-height: 150px;
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+
+/* HOVER */
+.stat-card:hover,
+.start-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* JUDUL */
+.stat-card h3,
+.start-card h3 {
+    margin: 0 0 18px;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #555;
+}
+
+
+/* ANGKA */
+.stat-card span,
+.start-card span {
+    font-size: 38px;
+    font-weight: 800;
+
+    color: #ed1b5b;
+}
+
+
+/* =================================
+   WARNA BERDASARKAN STATUS
+================================= */
+
+/* Graduate */
+#graduateCount {
+    color: #6b7280;
+}
+
+/* Resign */
+#resignCount {
+    color: #ef4444;
+}
+
+/* Hiatus */
+#hiatusCount {
+    color: #f59e0b;
+}
+
+/* Aktif */
+#aktifCount {
+    color: #22c55e;
+}
+
+/* Total Member */
+#aktif {
+    color: #ed1b5b;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+
+    .team-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* =================================
+   TABLET KECIL
+================================= */
+
+@media (max-width: 750px) {
+
+    .team-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .stat-card,
+    .start-card {
+        min-height: 130px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 500px) {
+
+    .team-stats {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        gap: 15px;
+    }
+
+    .stat-card,
+    .start-card {
+        min-height: 120px;
+    }
+
+    .stat-card h3,
+    .start-card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .stat-card span,
+    .start-card span {
+        font-size: 32px;
+    }
+
+}
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .member-container {
+        width: 92%;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .card img {
+        height: 280px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 9px 15px;
+        font-size: 12px;
+    }
+
+    .member-container {
+        width: 92%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        border-radius: 15px;
+    }
+
+    .card img {
+        height: 250px;
+    }
+
+    .card h3 {
+        font-size: 14px;
+        min-height: 50px;
+        margin: 13px 6px 8px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 20px 10px;
+    }
+
+    .member-container {
+        width: 94%;
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+
+    .card {
+        border-radius: 13px;
+        padding-bottom: 15px;
+    }
+
+    .card img {
+        height: 210px;
+    }
+
+    .card h3 {
+        font-size: 12px;
+        min-height: 45px;
+        margin: 10px 5px;
+    }
+
+    .badge {
+        top: 8px;
+        right: 8px;
+
+        padding: 5px 9px;
+
+        font-size: 8px;
+    }
+}

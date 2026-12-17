@@ -1,0 +1,604 @@
+/* ================================
+   RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   BODY
+================================ */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+  background: #111;
+  color: #fff;
+
+  padding: 20px 8%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 3px solid #e91e63;
+}
+
+
+/* ================================
+   LOGO
+================================ */
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  margin-top: 5px;
+
+  color: #e91e63;
+
+  font-size: 11px;
+  font-weight: bold;
+
+  letter-spacing: 3px;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  padding: 8px 0;
+
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+
+.navbar a.active {
+  color: #e91e63;
+
+  border-bottom: 2px solid #e91e63;
+}
+
+
+/* ================================
+   PAGE TITLE
+================================ */
+
+.page-title {
+  background: #fff;
+
+  text-align: center;
+
+  padding: 55px 20px 40px;
+}
+
+.page-title h1 {
+  color: #111;
+
+  font-size: 34px;
+
+  margin-bottom: 8px;
+}
+
+.page-title p {
+  color: #777;
+
+  font-size: 15px;
+}
+
+
+/* ================================
+   TEAM INFORMATION
+================================ */
+
+.team-info {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: 35px auto 0;
+}
+
+.info-card {
+  background: #111;
+
+  color: #fff;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.team-label {
+  display: inline-block;
+
+  background: #e91e63;
+
+  color: #fff;
+
+  padding: 6px 15px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 12px;
+}
+
+.info-card h2 {
+  font-size: 25px;
+
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  color: #ccc;
+
+  font-size: 14px;
+
+  max-width: 700px;
+
+  margin: auto;
+}
+
+
+/* ================================
+   LEADERSHIP CONTAINER
+================================ */
+
+.leadership-container {
+  width: 92%;
+  max-width: 1300px;
+
+  margin: 50px auto 70px;
+}
+
+
+/* ================================
+   TABLE HEADER
+================================ */
+
+.table-header {
+  text-align: center;
+
+  margin-bottom: 25px;
+}
+
+.table-header h2 {
+  color: #111;
+
+  font-size: 28px;
+
+  margin-bottom: 7px;
+}
+
+.table-header p {
+  color: #777;
+
+  font-size: 14px;
+}
+
+
+/* ================================
+   TABLE WRAPPER
+================================ */
+
+.table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  background: #fff;
+
+  border-radius: 15px;
+
+  box-shadow: 0 7px 25px rgba(0, 0, 0, 0.08);
+
+  border: 1px solid #e5e5e5;
+}
+
+
+/* ================================
+   TABLE
+================================ */
+
+.leadership-table {
+  width: 100%;
+
+  min-width: 900px;
+
+  border-collapse: collapse;
+
+  background: #fff;
+}
+
+
+/* ================================
+   TABLE HEADER
+================================ */
+
+.leadership-table thead tr:first-child th {
+  background: #111;
+
+  color: #fff;
+
+  font-size: 16px;
+
+  padding: 16px;
+
+  border: 1px solid #333;
+}
+
+.leadership-table thead tr:first-child th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.leadership-table thead tr:first-child th:last-child {
+  border-top-right-radius: 10px;
+}
+
+
+.leadership-table thead tr:nth-child(2) th {
+  background: #e91e63;
+
+  color: #fff;
+
+  font-size: 13px;
+
+  padding: 13px 10px;
+
+  border: 1px solid #d81b60;
+}
+
+
+/* ================================
+   TABLE BODY
+================================ */
+
+.leadership-table tbody td {
+  padding: 17px 14px;
+
+  border-bottom: 1px solid #eee;
+  border-right: 1px solid #eee;
+
+  text-align: center;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+}
+
+
+/* ================================
+   KAPTEN NAME
+================================ */
+
+.leadership-table tbody td:first-child {
+  color: #111;
+
+  font-weight: 600;
+
+  text-align: left;
+
+  min-width: 210px;
+}
+
+.leadership-table tbody td:first-child strong {
+  color: #111;
+}
+
+
+/* ================================
+   HOVER ROW
+================================ */
+
+.leadership-table tbody tr {
+  transition: 0.25s;
+}
+
+.leadership-table tbody tr:hover {
+  background: #fff0f5;
+}
+
+
+/* ================================
+   VACANT / LOWONG
+================================ */
+
+.leadership-table tbody tr.vacant-row {
+  background: #f2f2f2;
+}
+
+.leadership-table tbody tr.vacant-row td {
+  color: #888;
+
+  font-style: italic;
+}
+
+.leadership-table tbody tr.vacant-row td:first-child strong {
+  color: #e91e63;
+}
+
+
+/* ================================
+   TEAM STATUS
+================================ */
+
+.team-status {
+  width: 90%;
+  max-width: 900px;
+
+  margin: 0 auto 70px;
+
+  padding: 35px 30px;
+
+  background: #fff;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  border: 1px solid #e5e5e5;
+
+  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.07);
+}
+
+.team-status h2 {
+  color: #111;
+
+  font-size: 28px;
+
+  margin-bottom: 8px;
+}
+
+.team-status > p {
+  color: #777;
+
+  font-size: 14px;
+
+  max-width: 650px;
+
+  margin: 0 auto 25px;
+}
+
+
+/* ================================
+   STATUS DATE
+================================ */
+
+.status-date {
+  display: inline-flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 15px 25px;
+
+  background: #111;
+
+  border-radius: 10px;
+}
+
+.status-date span {
+  color: #fff;
+
+  font-size: 13px;
+}
+
+.status-date strong {
+  color: #e91e63;
+
+  font-size: 18px;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+  background: #111;
+
+  color: #aaa;
+
+  text-align: center;
+
+  padding: 25px 20px;
+
+  font-size: 13px;
+
+  border-top: 3px solid #e91e63;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .header {
+    padding: 20px 5%;
+  }
+
+  .navbar {
+    gap: 15px;
+  }
+
+  .navbar a {
+    font-size: 13px;
+  }
+
+  .leadership-container {
+    width: 94%;
+  }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+
+  .header {
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: center;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 14px;
+  }
+
+  .page-title {
+    padding: 40px 15px 30px;
+  }
+
+  .page-title h1 {
+    font-size: 27px;
+  }
+
+  .team-info {
+    width: 92%;
+  }
+
+  .info-card {
+    padding: 25px 18px;
+  }
+
+  .info-card h2 {
+    font-size: 22px;
+  }
+
+  .leadership-container {
+    width: 94%;
+
+    margin-top: 40px;
+  }
+
+  .table-header h2 {
+    font-size: 23px;
+  }
+
+  .team-status {
+    width: 92%;
+
+    padding: 28px 18px;
+  }
+
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 450px) {
+
+  .logo h1 {
+    font-size: 28px;
+  }
+
+  .navbar {
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+  }
+
+  .page-title h1 {
+    font-size: 24px;
+  }
+
+  .page-title p {
+    font-size: 13px;
+  }
+
+  .team-label {
+    font-size: 10px;
+  }
+
+  .info-card h2 {
+    font-size: 20px;
+  }
+
+  .info-card p {
+    font-size: 13px;
+  }
+
+  .table-header h2 {
+    font-size: 21px;
+  }
+
+  .table-header p {
+    font-size: 13px;
+  }
+
+  .status-date {
+    padding: 14px 18px;
+  }
+
+  .status-date strong {
+    font-size: 16px;
+  }
+
+}

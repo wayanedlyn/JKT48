@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - JKT48</title>
+    <link rel="stylesheet" href="../CSS/daftar.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+
+            <img src="../Image/logo Sister Grup 48/logo JKt48.png"
+                 alt="JKT48 Logo">
+
+            <h1>Buat Akun</h1>
+            <p>Gabung bersama JKT48 Fan Website</p>
+
+            <form id="registerForm">
+
+                <input type="text" id="fullname"
+                       placeholder="Nama Lengkap" required>
+
+                <input type="text" id="username"
+                       placeholder="Username" required>
+
+                <input type="email" id="email"
+                       placeholder="Email" required>
+
+                <input type="password" id="password"
+                       placeholder="Password" required minlength="8">
+
+                <input type="password" id="confirmPassword"
+                       placeholder="Konfirmasi Password" required>
+
+                <button type="submit">Daftar Sekarang</button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <div class="auth-link">
+                Sudah punya akun?
+                <a href="login.html">Login</a>
+            </div>
+
+            <a href="index.html" class="back-home">
+                ← Kembali ke Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="../Javascript/auth.js"></script>
+
+</body>
+</html>

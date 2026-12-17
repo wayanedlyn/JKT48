@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | JKT48 Official Fans Club</title>
+
+    <link rel="stylesheet" href="../CSS/login.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="index.html">JKT48</a>
+        </div>
+
+        <div class="login-container">
+
+            <!-- BAGIAN KIRI -->
+            <section class="ofc-section">
+
+                <h1>JKT48 Official Fans Club</h1>
+
+                <p class="ofc-description">
+                    Bergabunglah menjadi anggota JKT48 Official Fans Club (OFC)!
+                    Pada program JKT48 OFC Renewal 2024 ini, banyak benefit yang
+                    bisa kamu dapatkan! Kamu bisa menghadiri event khusus OFC,
+                    melakukan pemesanan tiket lebih awal dari non-OFC,
+                    dan banyak benefit lainnya.
+                </p>
+
+                <div class="benefit-grid">
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+                        <p>JKT48 Official Fans<br>Club Badge</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-ticket"></i>
+                        </div>
+                        <p>Akses prioritas tiket<br>event, theater, etc</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <p>Event Spesial OFC,<br>Online & Offline!</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-cake-candles"></i>
+                        </div>
+                        <p>Video Eksklusif<br>Ulang Tahun!</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <p>Lumina:<br>POV/Cinematic<br>Vlog</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+                        <p>Photoshoot Behind<br>The Scene</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon">
+                            <i class="fa-brands fa-discord"></i>
+                        </div>
+                        <p>Discord Stage<br>Channel</p>
+                    </div>
+
+                    <div class="benefit">
+                        <div class="benefit-icon guide-icon">
+                            <span>JKT48</span>
+                            <small>Official Fan Club</small>
+                        </div>
+                        <p>Petunjuk<br>Pendaftaran JKT48<br>Official Fan Club</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BAGIAN KANAN -->
+            <section class="form-section">
+
+                <div class="login-card">
+
+                    <h2>Login Anggota</h2>
+
+                    <p class="register-text">
+                        Belum terdaftar sebagai anggota?
+                        <a href="daftar.html">Daftar, yuk!</a>
+                    </p>
+
+                    <form id="loginForm">
+
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input
+                                type="email"
+                                id="loginEmail"
+                                placeholder="Tuliskan alamat email kamu"
+                                required>
+                        </div>
+
+                        <div class="form-group password-group">
+                            <label for="loginPassword">Password</label>
+
+                            <div class="password-wrapper">
+                                <input
+                                    type="password"
+                                    id="loginPassword"
+                                    placeholder="Masukan password kamu"
+                                    required>
+
+                                <button type="button" id="togglePassword"
+                                    class="toggle-password"
+                                    aria-label="Tampilkan password">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="remember">
+                                <input type="checkbox" id="rememberMe">
+                                <span>Ingat saya</span>
+                            </label>
+
+                            <a href="lupa-password.html">Lupa password</a>
+                        </div>
+
+                        <button type="submit" class="login-button">
+                            Login
+                        </button>
+
+                        <p id="message"></p>
+
+                    </form>
+
+                    <a href="index.html" class="homepage-button">
+                        Kembali ke <span>Homepage</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="../Javascript/auth.js"></script>
+
+    <script>
+        const togglePassword = document.getElementById("togglePassword");
+        const passwordInput = document.getElementById("loginPassword");
+
+        togglePassword.addEventListener("click", function () {
+            const isPassword = passwordInput.type === "password";
+
+            passwordInput.type = isPassword ? "text" : "password";
+
+            this.innerHTML = isPassword
+                ? '<i class="fa-solid fa-eye-slash"></i>'
+                : '<i class="fa-solid fa-eye"></i>';
+        });
+    </script>
+
+</body>
+</html>

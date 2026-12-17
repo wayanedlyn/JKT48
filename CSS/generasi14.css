@@ -1,0 +1,404 @@
+/* =================================
+   RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+  min-height: 100vh;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+  width: 100%;
+  height: 75px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.navigation a:hover {
+  color: #e91e63;
+}
+
+
+/* =================================
+   GENERATION HEADER
+================================= */
+
+.generation-header {
+  text-align: center;
+  padding: 65px 20px 45px;
+}
+
+.generation-label {
+  display: inline-block;
+  padding: 7px 18px;
+  border-radius: 20px;
+  background: #e91e63;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.generation-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.generation-header p {
+  color: #777;
+  font-size: 16px;
+}
+
+
+/* =================================
+   MEMBER CONTAINER
+================================= */
+
+.member-container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 0 auto 70px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+
+/* =================================
+   MEMBER CARD
+================================= */
+
+.member-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+
+/* =================================
+   MEMBER NUMBER
+================================= */
+
+.member-number {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(0, 0, 0, 0.72);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  z-index: 2;
+}
+
+
+/* =================================
+   MEMBER IMAGE
+================================= */
+
+.member-card > img {
+  width: 100%;
+  height: 360px;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+}
+
+
+/* =================================
+   MEMBER INFO
+================================= */
+
+.member-info {
+  padding: 20px 22px 24px;
+}
+
+.generation-badge {
+  display: inline-block;
+
+  padding: 5px 10px;
+  margin-bottom: 10px;
+
+  border-radius: 15px;
+
+  background: #fce4ec;
+  color: #e91e63;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.member-info h2 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.nickname {
+  color: #e91e63;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.age,
+.origin {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+
+/* =================================
+   OSHI CARD
+================================= */
+
+.oshi-card {
+  border: 2px solid #f1c40f;
+}
+
+.oshi-badge {
+  position: absolute;
+
+  top: 15px;
+  right: 15px;
+
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  background: #f1c40f;
+  color: #ffffff;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+
+  z-index: 3;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =================================
+   MEMBER TERMUDA
+================================= */
+
+.youngest-member-badge {
+  display: inline-block;
+
+  margin-left: 5px;
+  margin-bottom: 10px;
+
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  background: #2ecc71;
+  color: #ffffff;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+}
+
+
+/* =================================
+   MEMBER TERTUA
+================================= */
+
+.oldest-member-badge {
+  display: inline-block;
+
+  margin-left: 5px;
+  margin-bottom: 10px;
+
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  background: #f1c40f;
+  color: #ffffff;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+  width: 100%;
+  padding: 25px 20px;
+
+  background: #222;
+  color: #ffffff;
+
+  text-align: center;
+
+  font-size: 13px;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+  .header {
+    padding: 0 4%;
+  }
+
+  .navigation {
+    gap: 18px;
+  }
+
+  .member-container {
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .member-card > img {
+    height: 340px;
+  }
+
+  .generation-header h1 {
+    font-size: 36px;
+  }
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+  .header {
+    height: auto;
+    padding: 18px 20px;
+
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo img {
+    width: 90px;
+  }
+
+  .navigation {
+    width: 100%;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+  }
+
+  .navigation a {
+    font-size: 13px;
+  }
+
+  .generation-header {
+    padding: 45px 15px 30px;
+  }
+
+  .generation-header h1 {
+    font-size: 30px;
+  }
+
+  .generation-header p {
+    font-size: 14px;
+  }
+
+  .member-container {
+    width: 92%;
+
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+  }
+
+  .member-card > img {
+    height: 400px;
+  }
+
+  .member-info h2 {
+    font-size: 19px;
+  }
+}

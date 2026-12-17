@@ -1,0 +1,526 @@
+/* ========================================
+   RESET
+======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   CONTAINER
+======================================== */
+.container {
+    width: 100%;
+    padding: 35px 25px 50px;
+}
+
+
+/* ========================================
+   MENU FILTER
+======================================== */
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+
+/* ========================================
+   BUTTON
+======================================== */
+.btn {
+    display: inline-block;
+    padding: 11px 20px;
+
+    color: #fff;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 25px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Semua Member */
+.btn.semua {
+    background: #374151;
+}
+
+/* Team Love */
+.btn.love {
+    background: #e91e63;
+}
+
+/* Team Dream */
+.btn.dream {
+    background: #2196f3;
+}
+
+/* Team Passion */
+.btn.passion {
+    background: #9c27b0;
+}
+
+/* Trainee */
+.btn.trainee {
+    background: #ff9800;
+}
+
+/* Generasi 14 */
+.btn.generasi {
+    background: #009688;
+}
+
+
+/* Hover Button */
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+    opacity: 0.9;
+}
+
+
+/* Button Aktif */
+.btn.trainee {
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.35);
+}
+
+
+/* ========================================
+   MEMBER CONTAINER
+======================================== */
+.member-container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ========================================
+   MEMBER CARD
+======================================== */
+.card {
+    position: relative;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Hover Card */
+.card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ========================================
+   MEMBER IMAGE
+======================================== */
+.card img {
+    display: block;
+
+    width: 100%;
+    height: 320px;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Zoom foto ketika hover */
+.card:hover img {
+    transform: scale(1.04);
+}
+
+
+/* ========================================
+   MEMBER NAME
+======================================== */
+.card h3 {
+    min-height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px 12px 10px;
+
+    font-size: 18px;
+    line-height: 1.35;
+
+    color: #222;
+}
+
+
+/* ========================================
+   STATUS
+======================================== */
+.status {
+    display: inline-block;
+
+    margin: 0 auto 18px;
+
+    padding: 6px 14px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* RESIGN */
+.status.resign {
+    background: #dc2626;
+    color: #fff;
+
+    box-shadow:
+        0 3px 8px rgba(220, 38, 38, 0.25);
+}
+
+
+/* ========================================
+   CARD RESIGN
+======================================== */
+.card:has(.status.resign) {
+    border: 2px solid #dc2626;
+}
+
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #aaa;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
+
+/* =================================
+   STATISTIK STATUS TEAM
+================================= */
+
+.team-stats {
+    width: 100%;
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
+
+    box-sizing: border-box;
+}
+
+
+/* KARTU STATISTIK */
+.stat-card,
+.start-card {
+    min-height: 150px;
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+
+/* HOVER */
+.stat-card:hover,
+.start-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* JUDUL */
+.stat-card h3,
+.start-card h3 {
+    margin: 0 0 18px;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #555;
+}
+
+
+/* ANGKA */
+.stat-card span,
+.start-card span {
+    font-size: 38px;
+    font-weight: 800;
+
+    color: #ed1b5b;
+}
+
+
+/* =================================
+   WARNA BERDASARKAN STATUS
+================================= */
+
+/* Graduate */
+#graduateCount {
+    color: #6b7280;
+}
+
+/* Resign */
+#resignCount {
+    color: #ef4444;
+}
+
+/* Hiatus */
+#hiatusCount {
+    color: #f59e0b;
+}
+
+/* Aktif */
+#aktifCount {
+    color: #22c55e;
+}
+
+/* Total Member */
+#aktif {
+    color: #ed1b5b;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+
+    .team-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* =================================
+   TABLET KECIL
+================================= */
+
+@media (max-width: 750px) {
+
+    .team-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .stat-card,
+    .start-card {
+        min-height: 130px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 500px) {
+
+    .team-stats {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        gap: 15px;
+    }
+
+    .stat-card,
+    .start-card {
+        min-height: 120px;
+    }
+
+    .stat-card h3,
+    .start-card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .stat-card span,
+    .start-card span {
+        font-size: 32px;
+    }
+
+}
+/* ========================================
+   DESKTOP BESAR
+======================================== */
+@media (min-width: 1400px) {
+
+    .member-container {
+        grid-template-columns: repeat(5, 1fr);
+        max-width: 1500px;
+    }
+
+    .card img {
+        height: 330px;
+    }
+}
+
+
+/* ========================================
+   LAPTOP
+======================================== */
+@media (max-width: 1200px) {
+
+    .member-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card img {
+        height: 300px;
+    }
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+@media (max-width: 850px) {
+
+    .container {
+        padding: 25px 18px 40px;
+    }
+
+    .member-container {
+        width: 95%;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 9px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .card img {
+        height: 290px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+}
+
+
+/* ========================================
+   HP
+======================================== */
+@media (max-width: 550px) {
+
+    .container {
+        padding: 20px 12px 35px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .btn {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .member-container {
+        width: 94%;
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .card img {
+        height: 380px;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+}
+
+
+/* ========================================
+   HP KECIL
+======================================== */
+@media (max-width: 380px) {
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .card img {
+        height: 350px;
+    }
+}

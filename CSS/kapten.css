@@ -1,0 +1,316 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background: linear-gradient(135deg, #111, #333);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+.nav-menu {
+    background: #e91e63;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 12px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    background: white;
+    color: #e91e63;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+/* =========================
+   SECTION
+========================= */
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    text-align: center;
+    color: #e91e63;
+    font-size: 28px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #e91e63;
+    margin: 8px auto 0;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   INTRO
+========================= */
+.intro {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.intro p {
+    text-align: justify;
+    font-size: 17px;
+}
+
+
+/* =========================
+   CARD CONTAINER
+========================= */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    color: #e91e63;
+    font-size: 20px;
+    margin: 18px 15px 10px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 7px 15px;
+    color: #555;
+}
+
+
+/* =========================
+   PLACEHOLDER
+========================= */
+.placeholder {
+    padding: 35px 20px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder h3 {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+.description {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.description p {
+    text-align: justify;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.description ol {
+    padding-left: 25px;
+}
+
+.description li {
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+.description strong {
+    color: #e91e63;
+}
+
+.captain-label {
+    display: inline-block;
+    background: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+.second-youngest {
+    display: inline-block;
+    background: #e5e5e5;
+    color: #333;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: #111;
+    color: white;
+    margin-top: 60px;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.footer-content h3 {
+    color: #e91e63;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    color: #ccc;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE - TABLET
+========================= */
+@media (max-width: 900px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE - HP
+========================= */
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+    }
+
+    .nav-menu a {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 350px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .description {
+        padding: 20px;
+    }
+
+}

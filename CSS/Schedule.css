@@ -1,0 +1,822 @@
+
+/* =====================================================
+   JKT48 FAN MADE WEBSITE
+   SCHEDULE PAGE
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e60023;
+    --primary-dark: #bd001c;
+    --dark: #222;
+    --gray: #777;
+    --light: #f5f5f5;
+    --white: #fff;
+    --border: #e8e8e8;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+select {
+    font-family: inherit;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    background: var(--white);
+    position: relative;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1250px;
+    min-height: 82px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    list-style: none;
+}
+
+.nav-menu li a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: var(--primary);
+}
+
+.nav-menu li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    left: 0;
+    bottom: -8px;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
+    width: 100%;
+}
+
+.login-btn {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 22px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   HERO BANNER
+===================================================== */
+
+.hero {
+    width: 100%;
+    height: 390px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.58)),
+        url("../Image/banner schedule.jpg") center/cover no-repeat;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(150, 0, 25, 0.35),
+        rgba(0, 0, 0, 0.2)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--white);
+    padding: 20px;
+}
+
+.hero-content p {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.hero-content span {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 7px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* =====================================================
+   FILTER SECTION
+===================================================== */
+
+.filter-section {
+    width: 100%;
+    padding: 45px 0;
+    background: var(--light);
+    border-bottom: 1px solid var(--border);
+}
+
+.filter-container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 25px;
+    align-items: end;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.filter-group > label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #333;
+}
+
+.filter-group select {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    background: var(--white);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    color: #444;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-group select:focus {
+    border-color: var(--primary);
+}
+
+.radio-options {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    min-height: 48px;
+}
+
+.radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #555;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.radio-options input {
+    accent-color: var(--primary);
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* =====================================================
+   SCHEDULE SECTION
+===================================================== */
+
+.schedule-section {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 8px 0;
+    color: #222;
+}
+
+.section-title p {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+/* =====================================================
+   SCHEDULE CARD
+===================================================== */
+
+.schedule-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.schedule-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    min-height: 145px;
+    padding: 22px 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 5px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+    transition: 0.3s;
+}
+
+.schedule-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+    border-left-color: var(--primary-dark);
+}
+
+/* DATE */
+
+.date-box {
+    min-width: 80px;
+    height: 88px;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.date-box span {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.date-box small {
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 6px;
+    letter-spacing: 2px;
+}
+
+/* SCHEDULE INFO */
+
+.schedule-info {
+    flex: 1;
+}
+
+.schedule-info .team {
+    font-size: 11px;
+    color: var(--gray);
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.category {
+    display: inline-block;
+    padding: 4px 11px;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+.category.show {
+    color: #b4001c;
+    background: #ffe6eb;
+}
+
+.category.event {
+    color: #1559a6;
+    background: #e7f1ff;
+}
+
+.schedule-info h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 10px 0;
+    color: #292929;
+}
+
+.schedule-info .time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.schedule-info .time i {
+    color: var(--primary);
+}
+
+/* DETAIL BUTTON */
+
+.detail-btn {
+    min-width: 125px;
+    padding: 12px 18px;
+    text-align: center;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.detail-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* =====================================================
+   EMPTY SCHEDULE
+===================================================== */
+
+.empty-schedule {
+    text-align: center;
+    padding: 65px 20px;
+    color: var(--gray);
+}
+
+.empty-schedule[hidden] {
+    display: none;
+}
+
+.empty-schedule i {
+    font-size: 45px;
+    color: #ccc;
+    margin-bottom: 18px;
+}
+
+.empty-schedule h3 {
+    font-size: 19px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.empty-schedule p {
+    font-size: 13px;
+}
+
+/* =====================================================
+   PAGINATION
+===================================================== */
+
+.pagination {
+    margin-top: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.pagination button {
+    border: 1px solid #ddd;
+    background: var(--white);
+    color: #444;
+    padding: 12px 18px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagination button:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.pagination span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* =====================================================
+   OFFICIAL INFORMATION
+===================================================== */
+
+.official-info {
+    background: #252525;
+    color: var(--white);
+    padding: 45px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.official-info h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.official-info p {
+    color: #ccc;
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.official-info > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 22px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.official-info > a:hover {
+    background: var(--primary-dark);
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+    background: #171717;
+    color: var(--white);
+    padding: 55px 8% 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer-brand h2 {
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 380px;
+    margin-bottom: 8px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #aaa;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    color: #888;
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .nav-container {
+        width: 94%;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .filter-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .category-filter {
+        grid-column: 1 / -1;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: auto;
+    }
+
+    .nav-container {
+        width: 92%;
+        min-height: 70px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 0;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    .nav-container nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        padding: 12px 0 5px;
+        border-top: 1px solid #eee;
+    }
+
+    .nav-menu li a {
+        font-size: 11px;
+    }
+
+    .login-btn {
+        padding: 9px 13px;
+        font-size: 10px;
+    }
+
+    .hero {
+        height: 270px;
+    }
+
+    .hero-content p {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .filter-section {
+        padding: 30px 0;
+    }
+
+    .filter-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .category-filter {
+        grid-column: auto;
+    }
+
+    .radio-options {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .schedule-section {
+        width: 90%;
+        padding: 50px 0;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .schedule-card {
+        position: relative;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .date-box {
+        min-width: 65px;
+        height: 72px;
+    }
+
+    .date-box span {
+        font-size: 26px;
+    }
+
+    .date-box small {
+        font-size: 10px;
+    }
+
+    .schedule-info {
+        min-width: 0;
+        width: calc(100% - 85px);
+    }
+
+    .schedule-info h3 {
+        font-size: 14px;
+    }
+
+    .schedule-info .time {
+        font-size: 10px;
+    }
+
+    .detail-btn {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .pagination button {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .pagination span {
+        width: 100%;
+        text-align: center;
+        order: -1;
+        margin-bottom: 8px;
+    }
+
+    .official-info {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 35px 6%;
+    }
+
+    .official-info h2 {
+        font-size: 19px;
+    }
+
+    .footer {
+        padding: 40px 6% 0;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand h2 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu li a {
+        font-size: 10px;
+    }
+
+    .radio-options {
+        gap: 12px;
+    }
+}

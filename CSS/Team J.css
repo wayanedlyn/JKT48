@@ -1,0 +1,512 @@
+/* ================================
+   RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   BODY
+================================ */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+  background: #111;
+  color: #fff;
+
+  padding: 20px 8%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 3px solid #e91e63;
+}
+
+
+/* ================================
+   LOGO
+================================ */
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  font-size: 11px;
+  color: #e91e63;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  padding: 8px 0;
+
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+
+.navbar a.active {
+  color: #e91e63;
+  border-bottom: 2px solid #e91e63;
+}
+
+
+/* ================================
+   PAGE TITLE
+================================ */
+
+.page-title {
+  text-align: center;
+  padding: 55px 20px 35px;
+  background: #fff;
+}
+
+.page-title h1 {
+  font-size: 34px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.page-title > p {
+  color: #777;
+  font-size: 15px;
+}
+
+
+/* ================================
+   MEMBER CONTAINER
+================================ */
+
+.member-container {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 40px auto 70px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+
+/* ================================
+   MEMBER CARD
+================================ */
+
+.member-card {
+  position: relative;
+
+  background: #fff;
+
+  border-radius: 14px;
+  overflow: hidden;
+
+  border: 1px solid #e5e5e5;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================================
+   MEMBER NUMBER
+================================ */
+
+.member-number {
+  position: absolute;
+
+  top: 12px;
+  left: 12px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #111;
+  color: #fff;
+
+  border-radius: 50%;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  z-index: 2;
+
+  border: 2px solid #fff;
+}
+
+
+/* ================================
+   MEMBER IMAGE
+================================ */
+
+.member-card img {
+  width: 100%;
+  height: 330px;
+
+  object-fit: cover;
+  object-position: center top;
+
+  display: block;
+
+  background: #eee;
+
+  transition: transform 0.4s ease;
+}
+
+.member-card:hover img {
+  transform: scale(1.03);
+}
+
+
+/* ================================
+   MEMBER INFO
+================================ */
+
+.member-info {
+  padding: 22px 22px 25px;
+}
+
+.member-info h2 {
+  font-size: 21px;
+  color: #111;
+
+  margin: 10px 0 7px;
+
+  line-height: 1.3;
+}
+
+
+/* ================================
+   GENERATION BADGE
+================================ */
+
+.generation-badge {
+  display: inline-block;
+
+  background: #e91e63;
+  color: #fff;
+
+  padding: 5px 12px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: bold;
+
+  letter-spacing: 0.5px;
+
+  margin-bottom: 5px;
+}
+
+
+/* ================================
+   CAPTAIN BADGE
+================================ */
+
+.captain-badge {
+  display: inline-block;
+
+  background: #111;
+  color: #fff;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: bold;
+
+  letter-spacing: 0.4px;
+
+  margin: 5px 5px 0 0;
+
+  border-left: 3px solid #e91e63;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================================
+   NICKNAME
+================================ */
+
+.nickname {
+  color: #e91e63;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  margin-bottom: 10px;
+}
+
+
+/* ================================
+   TEAM
+================================ */
+
+.team {
+  color: #555;
+
+  font-size: 14px;
+
+  margin-bottom: 5px;
+}
+
+.team::before {
+  content: "Team: ";
+
+  font-weight: bold;
+  color: #222;
+}
+
+
+/* ================================
+   YEAR
+================================ */
+
+.year {
+  color: #888;
+
+  font-size: 13px;
+
+  border-top: 1px solid #eee;
+
+  padding-top: 10px;
+
+  margin-top: 10px;
+}
+
+
+/* ================================
+   TEAM STATUS
+================================ */
+
+.team-status {
+  width: fit-content;
+
+  margin: 25px auto 0;
+
+  padding: 18px 30px;
+
+  background: #111;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.team-status p {
+  color: #fff;
+
+  font-size: 14px;
+
+  margin-bottom: 5px;
+}
+
+.team-status strong {
+  display: block;
+
+  color: #e91e63;
+
+  font-size: 20px;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+  background: #111;
+
+  color: #aaa;
+
+  text-align: center;
+
+  padding: 25px 20px;
+
+  font-size: 13px;
+
+  border-top: 3px solid #e91e63;
+}
+
+.footer p {
+  margin: 0;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .header {
+    padding: 20px 5%;
+  }
+
+  .navbar {
+    gap: 15px;
+  }
+
+  .navbar a {
+    font-size: 13px;
+  }
+
+  .member-container {
+    grid-template-columns: repeat(2, 1fr);
+
+    width: 90%;
+  }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+
+  .header {
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: center;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+  }
+
+  .page-title {
+    padding: 40px 15px 30px;
+  }
+
+  .page-title h1 {
+    font-size: 27px;
+  }
+
+  .member-container {
+    grid-template-columns: 1fr;
+
+    width: 92%;
+
+    gap: 25px;
+  }
+
+  .member-card img {
+    height: 380px;
+  }
+
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 450px) {
+
+  .logo h1 {
+    font-size: 28px;
+  }
+
+  .navbar {
+    gap: 10px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+  }
+
+  .member-card img {
+    height: 330px;
+  }
+
+  .member-info {
+    padding: 18px;
+  }
+
+  .member-info h2 {
+    font-size: 19px;
+  }
+
+  .team-status {
+    width: 90%;
+
+    padding: 16px 20px;
+  }
+
+  .team-status strong {
+    font-size: 17px;
+  }
+
+}

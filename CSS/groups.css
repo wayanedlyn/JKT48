@@ -1,0 +1,614 @@
+/* =========================================
+   48 GROUP - SISTER GROUPS
+   groups.css
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f6fa;
+    color: #222;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+header {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 800;
+    color: #e60012;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   NAV MENU
+========================================= */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 3px;
+
+    background: #e60012;
+
+    bottom: -8px;
+    left: 0;
+
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #e60012;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+    width: 100%;
+}
+
+.nav-menu a.active {
+    color: #e60012;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 420px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(120, 0, 10, 0.95),
+            rgba(230, 0, 18, 0.85)
+        );
+}
+
+.hero-content {
+    max-width: 800px;
+    color: white;
+}
+
+.hero-content span {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    opacity: 0.85;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.breadcrumb {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: 20px 30px;
+
+    display: flex;
+    gap: 10px;
+
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #e60012;
+    font-weight: 600;
+}
+
+.breadcrumb span {
+    color: #888;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 30px 80px;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.section-title {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-title span {
+    color: #e60012;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin: 10px 0 15px;
+    font-weight: 800;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   GROUP CONTAINER
+========================================= */
+
+.group-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =========================================
+   GROUP CARD
+========================================= */
+
+.group-card {
+    position: relative;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    text-decoration: none;
+    color: inherit;
+
+    border: 1px solid #eeeeee;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.06);
+
+    transition: 0.35s ease;
+}
+
+.group-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 20px 40px rgba(230, 0, 18, 0.15);
+
+    border-color: rgba(230, 0, 18, 0.25);
+}
+
+
+/* =========================================
+   IMAGE BOX
+========================================= */
+
+.image-box {
+    height: 180px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fafafa,
+            #f0f0f0
+        );
+
+    overflow: hidden;
+}
+
+.image-box img {
+    max-width: 100%;
+    max-height: 110px;
+
+    object-fit: contain;
+
+    transition: 0.4s ease;
+}
+
+.group-card:hover .image-box img {
+    transform: scale(1.1);
+}
+
+
+/* =========================================
+   GROUP INFORMATION
+========================================= */
+
+.group-info {
+    padding: 20px 22px 15px;
+}
+
+.group-info h3 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #222;
+
+    margin-bottom: 5px;
+
+    transition: 0.3s;
+}
+
+.group-card:hover .group-info h3 {
+    color: #e60012;
+}
+
+.group-info p {
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   VISIT WEBSITE
+========================================= */
+
+.visit {
+    padding: 15px 22px 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    color: #e60012;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid #eeeeee;
+
+    transition: 0.3s;
+}
+
+.visit i {
+    transition: 0.3s;
+}
+
+.group-card:hover .visit i {
+    transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: #181818;
+    color: white;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+
+    text-align: center;
+
+    padding: 60px 20px 40px;
+}
+
+.footer-content h2 {
+    color: #e60012;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #e60012;
+}
+
+
+/* =========================================
+   COPYRIGHT
+========================================= */
+
+.copyright {
+    text-align: center;
+
+    border-top: 1px solid #333;
+
+    padding: 18px;
+
+    font-size: 12px;
+
+    color: #777;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media screen and (max-width: 992px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .group-container {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 18px 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .breadcrumb {
+        padding: 18px 20px;
+    }
+
+    main {
+        padding: 30px 20px 60px;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .group-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 15px;
+    }
+
+    .image-box {
+        height: 150px;
+        padding: 20px;
+    }
+
+    .image-box img {
+        max-height: 80px;
+    }
+
+    .group-info {
+        padding: 15px;
+    }
+
+    .group-info h3 {
+        font-size: 18px;
+    }
+
+    .group-info p {
+        font-size: 11px;
+    }
+
+    .visit {
+        padding: 13px 15px 16px;
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    .hero {
+        min-height: 300px;
+        padding: 40px 15px;
+    }
+
+    .hero-content span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    .group-container {
+        grid-template-columns: 1fr;
+    }
+
+    .image-box {
+        height: 180px;
+    }
+
+    .image-box img {
+        max-height: 100px;
+    }
+
+    .group-info h3 {
+        font-size: 21px;
+    }
+
+    .group-info p {
+        font-size: 13px;
+    }
+
+    .visit {
+        font-size: 12px;
+    }
+
+}
+
