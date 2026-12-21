@@ -1,90 +1,80 @@
+
 /* ========================================
-   RESET
+   GLOBAL
 ======================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #f5f7fb;
-    color: #222;
-    line-height: 1.5;
+    background: linear-gradient(135deg, #fff5f8, #f5f0ff);
+    color: #333;
+    min-height: 100vh;
 }
 
 /* ========================================
    NAVBAR
 ======================================== */
+
 header {
     width: 100%;
-    background: #111827;
-    padding: 16px 20px;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+    background: linear-gradient(135deg, #d81b60, #8e24aa);
+    padding: 18px 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
 .nav-menu {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 6px;
+    gap: 30px;
 }
 
 .nav-menu a {
-    color: #ffffff;
+    color: white;
     text-decoration: none;
-    padding: 10px 15px;
-    font-size: 14px;
-    font-weight: 600;
-    border-radius: 8px;
-    transition: all 0.3s ease;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .nav-menu a:hover {
-    background: #e91e63;
+    color: #ffd6e7;
     transform: translateY(-2px);
 }
 
 /* ========================================
-   JUDUL
+   PAGE TITLE
 ======================================== */
+
 h2 {
     text-align: center;
-    margin-top: 35px;
-    margin-bottom: 12px;
-    color: #111827;
+    margin: 35px 0 20px;
+    color: #c2185b;
     font-size: 30px;
-    font-weight: 700;
+    font-weight: 800;
 }
 
 /* ========================================
    BREADCRUMB
 ======================================== */
+
 .breadcrumb {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     list-style: none;
     margin-bottom: 30px;
-    font-size: 14px;
-}
-
-.breadcrumb li {
-    color: #777;
+    color: #888;
 }
 
 .breadcrumb a {
-    color: #e91e63;
+    color: #c2185b;
     text-decoration: none;
     font-weight: 600;
 }
@@ -94,771 +84,389 @@ h2 {
 }
 
 /* ========================================
-   CONTAINER
+   FILTER MENU
 ======================================== */
+
 .container {
     width: 100%;
-    padding: 0 25px;
+    padding: 10px 20px 30px;
 }
 
-/* ========================================
-   MENU FILTER
-======================================== */
 .menu {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 35px;
+    gap: 15px;
 }
 
-/* ========================================
-   FILTER BUTTON
-======================================== */
 .btn {
     display: inline-block;
-    padding: 11px 20px;
-    color: #ffffff;
+    padding: 12px 23px;
+    border-radius: 30px;
     text-decoration: none;
+    color: white;
     font-size: 14px;
-    font-weight: 700;
-    border-radius: 25px;
-    transition: all 0.3s ease;
-}
-
-.btn.semua {
-    background: #374151;
-}
-
-.btn.love {
-    background: #e91e63;
-}
-
-.btn.dream {
-    background: #2196f3;
-}
-
-.btn.passion {
-    background: #9c27b0;
-}
-
-.btn.trainee {
-    background: #ff9800;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
 .btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
-    opacity: 0.9;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn.semua {
+    background: linear-gradient(135deg, #d81b60, #ad1457);
+}
+
+.btn.love {
+    background: linear-gradient(135deg, #ec407a, #c2185b);
+}
+
+.btn.dream {
+    background: linear-gradient(135deg, #42a5f5, #1565c0);
+}
+
+.btn.passion {
+    background: linear-gradient(135deg, #ff9800, #e65100);
+}
+
+.btn.trainee {
+    background: linear-gradient(135deg, #8e24aa, #5e35b1);
 }
 
 /* ========================================
    MEMBER CONTAINER
 ======================================== */
+
 .member-container {
-    width: 92%;
-    max-width: 1500px;
-    margin: 0 auto 60px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 30px 50px;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
 }
 
 /* ========================================
    MEMBER CARD
 ======================================== */
+
 .card {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     background: #ffffff;
-    border-radius: 16px;
-    overflow: hidden;
+    border-radius: 18px;
+    padding: 15px;
     text-align: center;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+    border: 1px solid #f3dce7;
+    box-shadow: 0 5px 18px rgba(120, 40, 80, 0.10);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid #eeeeee;
 }
 
 .card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 12px 25px rgba(120, 40, 80, 0.18);
 }
 
-/* ========================================
-   MEMBER IMAGE
-======================================== */
-.card > img {
-    display: block;
+.card img {
     width: 100%;
-    height: 320px;
+    height: 270px;
     object-fit: cover;
-    transition: transform 0.4s ease;
+    object-position: center top;
+    border-radius: 13px;
+    margin-bottom: 15px;
 }
 
-.card:hover > img {
-    transform: scale(1.04);
+.card h3 {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 700;
+    margin-bottom: 13px;
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-/* ========================================
-   IMAGE CONTAINER
-   Untuk card Freya
-======================================== */
-.image-container {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
+.card a {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #d81b60, #8e24aa);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.image-container img {
-    display: block;
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    transition: transform 0.4s ease;
-}
-
-.card:hover .image-container img {
-    transform: scale(1.04);
+.card a:hover {
+    background: linear-gradient(135deg, #ad1457, #6a1b9a);
+    transform: scale(1.05);
 }
 
 /* ========================================
    MEMBER NAME
 ======================================== */
-.card h3 {
-    min-height: 65px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 15px 12px 8px;
-    color: #222;
-    font-size: 18px;
-    line-height: 1.35;
-    font-weight: 700;
-}
 
 .member-name {
     cursor: pointer;
+    transition: color 0.3s;
 }
 
 .member-name:hover {
-    color: #e91e63;
+    color: #d81b60;
 }
 
 /* ========================================
-   DETAIL BUTTON
+   GENERAL BADGE
 ======================================== */
-.card > a {
+
+.badge {
     display: inline-block;
-    margin: 5px 0 20px;
-    padding: 9px 18px;
-    background: #111827;
-    color: #ffffff;
-    border-radius: 7px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    transition: all 0.3s ease;
-}
-
-.card > a:hover {
-    background: #e91e63;
-    transform: translateY(-2px);
-}
-
-/* ========================================
-   STATUS
-======================================== */
-.status {
-    display: inline-block;
-    margin: 0 auto 10px;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-}
-
-/* GRADUATED */
-.status.graduated {
-    background: #6b7280;
-    color: #ffffff;
-    box-shadow: 0 3px 8px rgba(107, 114, 128, 0.25);
-}
-
-/* RESIGN */
-.status.resign {
-    background: #dc2626;
-    color: #ffffff;
-    box-shadow: 0 3px 8px rgba(220, 38, 38, 0.25);
-}
-
-/* AKTIF / HIATUS STYLE */
-.status.hiatus {
-    background: #16a34a;
-    color: #ffffff;
-}
-
-/* ========================================
-   STATUS SEGERA GRADUATE
-======================================== */
-.status.graduating {
-    background: #f59e0b;
-    color: #ffffff;
     padding: 7px 15px;
     border-radius: 20px;
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-    box-shadow: 0 3px 9px rgba(245, 158, 11, 0.30);
-}
-
-/* ========================================
-   COMING SOON GRADUATION
-======================================== */
-.graduation-status {
-    display: inline-block;
-    margin: 10px auto;
-    padding: 8px 16px;
-    background: linear-gradient(135deg, #ff4d6d, #c9184a);
-    color: #ffffff;
-    font-size: 13px;
-    font-weight: bold;
-    text-transform: uppercase;
+    font-weight: 800;
     letter-spacing: 1px;
-    border-radius: 20px;
-    box-shadow: 0 3px 8px rgba(201, 24, 74, 0.3);
-    transition: all 0.3s ease;
+    text-transform: uppercase;
+    margin-bottom: 12px;
 }
 
-.graduation-status:hover {
-    background: linear-gradient(135deg, #c9184a, #ff4d6d);
-    transform: translateY(-2px);
-}
-
-/* ========================================
-   GRADUATED CARD
-======================================== */
-.card:has(.status.graduated) {
-    border: 2px solid #9ca3af;
-}
-
-/* ========================================
-   RESIGN CARD
-======================================== */
-.card:has(.status.resign) {
-    border: 2px solid #dc2626;
-}
-
-/* ========================================
-   CAPTAIN CARD
-======================================== */
-.card.captain {
-    border: 2px solid #e91e63;
-    box-shadow: 0 6px 20px rgba(233, 30, 99, 0.18);
-}
-
-.card.captain:hover {
-    box-shadow: 0 14px 32px rgba(233, 30, 99, 0.28);
-}
-
-.card.captain h3 {
-    color: #e91e63;
-}
-
-/* ========================================
-   CAPTAIN BADGE
-======================================== */
-.badge {
-    position: absolute;
-    top: 14px;
-    left: 14px;
-    z-index: 10;
-    padding: 7px 12px;
-    background: #e91e63;
-    color: #ffffff;
-    border-radius: 20px;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.3px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-}
-
-/* BADGE GRADUATED */
 .badge.graduated {
-    position: absolute;
-    top: 14px;
-    left: 14px;
-    z-index: 10;
-    background: #6b7280;
-    color: #ffffff;
-    padding: 7px 12px;
-    border-radius: 20px;
-    font-size: 10px;
-    font-weight: 700;
+    background: #757575;
+    color: white;
 }
 
 /* ========================================
-   NINA - SEGERA GRADUATE
+   MEMBER STATUS
 ======================================== */
-.card .announcement {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    z-index: 10;
-    background: #f59e0b;
-    color: #ffffff;
-    padding: 7px 13px;
+
+.status {
+    display: inline-block;
+    padding: 7px 15px;
+    margin: 5px 0 12px;
     border-radius: 20px;
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-    animation: announcementPulse 2s infinite;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
-@keyframes announcementPulse {
-    0% {
-        transform: scale(1);
-    }
+.status.graduated {
+    background: #757575;
+    color: white;
+}
 
-    50% {
-        transform: scale(1.05);
-    }
+.status.resign {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
 
-    100% {
-        transform: scale(1);
-    }
+.status.hiatus {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.status.graduating {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+/* ========================================
+   GRADUATION STATUS
+======================================== */
+
+.graduation-status {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px 0 12px;
+    border-radius: 20px;
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffcc80;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* ========================================
+   ANNOUNCEMENT
+======================================== */
+
+.announcement {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff9800, #e65100);
+    color: white;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
 }
 
 /* ========================================
    GENERATION
 ======================================== */
-.card .generation {
-    margin: -5px 0 10px;
-    color: #777;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
+
+.generation {
+    color: #8e24aa;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
 }
 
 /* ========================================
-   BORDER CARD NINA
+   JKT48 OVERALL CAPTAIN - FREYA
 ======================================== */
-.card:has(.announcement) {
-    border: 2px solid #f59e0b;
+
+.card.captain {
+    border: 2px solid #e6b422;
+    background: linear-gradient(180deg, #fffdf3, #ffffff);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.20);
 }
 
-.card:has(.announcement):hover {
-    box-shadow: 0 12px 30px rgba(245, 158, 11, 0.25);
+.card.captain:hover {
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.35);
+}
+
+.card.captain .image-container {
+    position: relative;
+    width: 100%;
+}
+
+.card.captain .image-container img {
+    display: block;
+    width: 100%;
+}
+
+.card.captain .badge {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 95%;
+    padding: 9px 15px;
+    margin: 0;
+    background: linear-gradient(135deg, #f9d976, #b8860b);
+    color: #ffffff;
+    border: 1px solid #fff1b8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+.card.captain h3 {
+    color: #9a7200;
+}
+
+/* ========================================
+   TEAM PASSION CAPTAIN - CHRISTY
+======================================== */
+
+.card.passion-captain-card {
+    border: 2px solid #f39c12;
+    background: linear-gradient(180deg, #fff8ed, #ffffff);
+    box-shadow: 0 6px 20px rgba(230, 126, 34, 0.18);
+}
+
+.card.passion-captain-card:hover {
+    box-shadow: 0 12px 28px rgba(230, 126, 34, 0.32);
+}
+
+.passion-captain-badge {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-bottom: 13px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ffb347, #e67e22);
+    color: #ffffff;
+    border: 1px solid #ffd18a;
+    box-shadow: 0 4px 12px rgba(230, 126, 34, 0.25);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+/* ========================================
+   TEAM LOVE CAPTAIN - FIONY
+======================================== */
+
+.card.love-captain-card {
+    border: 2px solid #ec407a;
+    background: linear-gradient(180deg, #fff3f7, #ffffff);
+    box-shadow: 0 6px 20px rgba(236, 64, 122, 0.18);
+}
+
+.card.love-captain-card:hover {
+    box-shadow: 0 12px 28px rgba(236, 64, 122, 0.32);
+}
+
+.love-captain-badge {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-bottom: 13px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #f06292, #c2185b);
+    color: #ffffff;
+    border: 1px solid #f8bbd0;
+    box-shadow: 0 4px 12px rgba(194, 24, 91, 0.25);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+/* ========================================
+   TEAM DREAM CAPTAIN - MARSHA
+======================================== */
+
+.card.dream-captain-card {
+    border: 2px solid #42a5f5;
+    background: linear-gradient(180deg, #f0f8ff, #ffffff);
+    box-shadow: 0 6px 20px rgba(33, 150, 243, 0.18);
+}
+
+.card.dream-captain-card:hover {
+    box-shadow: 0 12px 28px rgba(33, 150, 243, 0.32);
+}
+
+.dream-captain-badge {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 12px 0 5px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #64b5f6, #1565c0);
+    color: #ffffff;
+    border: 1px solid #bbdefb;
+    box-shadow: 0 4px 12px rgba(21, 101, 192, 0.25);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
 }
 
 /* ========================================
    FOOTER
 ======================================== */
+
 footer {
     width: 100%;
-    background: #111827;
+    margin-top: 30px;
+    padding: 25px 20px;
+    background: linear-gradient(135deg, #8e24aa, #d81b60);
     color: #ffffff;
     text-align: center;
-    padding: 25px 20px;
-    margin-top: 30px;
 }
 
 footer p {
-    color: #d1d5db;
     font-size: 13px;
     line-height: 1.6;
-}
-
-/* ========================================
-   SCROLLBAR
-======================================== */
-::-webkit-scrollbar {
-    width: 8px;
-}
-
-::-webkit-scrollbar-track {
-    background: #eeeeee;
-}
-
-::-webkit-scrollbar-thumb {
-    background: #999999;
-    border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: #666666;
-}
-
-/* TEAM DREAM CAPTAIN */
-.card.dream-captain-card {
-    position: relative;
-    padding: 16px;
-    background: linear-gradient(145deg, #effaff, #ffffff);
-    border: 2px solid #56b9dc;
-    border-radius: 20px;
-    text-align: center;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(40, 160, 200, 0.15);
-    transition: 0.3s ease;
-}
-
-.card.dream-captain-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 25px rgba(40, 160, 200, 0.3);
-}
-
-.card.dream-captain-card img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-    object-position: top center;
-    border-radius: 14px;
-    border: 2px solid #8bd4eb;
-}
-
-.card.dream-captain-card h3 {
-    margin: 18px 0 12px;
-    color: #16769a;
-    font-size: 23px;
-    font-weight: 800;
-}
-
-/* Dream Captain Badge */
-.dream-captain-badge {
-    display: inline-block;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #56c5e8, #16769a);
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 900;
-    letter-spacing: 1.5px;
-    border-radius: 30px;
-    box-shadow: 0 4px 12px rgba(22, 118, 154, 0.3);
-}
-
-/* =================================
-   FIONY ALVERIA - TEAM LOVE CAPTAIN
-================================= */
-
-.card.love-captain-card {
-    position: relative;
-    padding: 18px;
-    background: linear-gradient(145deg, #fff5f7, #ffffff);
-    border: 2px solid #e85d75;
-    border-radius: 20px;
-    text-align: center;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(232, 93, 117, 0.18);
-    transition: 0.3s ease;
-}
-
-.card.love-captain-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 25px rgba(232, 93, 117, 0.3);
-}
-
-.card.love-captain-card img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-    object-position: top center;
-    border-radius: 14px;
-    border: 2px solid #f2a1b0;
-}
-
-.card.love-captain-card h3 {
-    margin: 18px 0 12px;
-    color: #b83250;
-    font-size: 23px;
-    font-weight: 800;
-}
-
-/* Team Love Captain Badge */
-.love-captain-badge {
-    display: inline-block;
-    margin-bottom: 15px;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #f17c94, #c92f50);
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 900;
-    letter-spacing: 1.5px;
-    border-radius: 30px;
-    box-shadow: 0 4px 12px rgba(201, 47, 80, 0.25);
-}
-
-/* Detail Button */
-.card.love-captain-card a {
-    display: inline-block;
-    margin-top: 8px;
-    padding: 10px 22px;
-    background: #c92f50;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-    border-radius: 8px;
-    transition: 0.3s ease;
-}
-
-.card.love-captain-card a:hover {
-    background: #8f1f39;
-}
-
-/* =================================
-   ANGELINA CHRISTY - TEAM PASSION
-================================= */
-
-.card.passion-captain-card {
-    position: relative;
-    padding: 18px;
-    background: linear-gradient(145deg, #fff8ed, #ffffff);
-    border: 2px solid #e99a36;
-    border-radius: 20px;
-    text-align: center;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(233, 154, 54, 0.18);
-    transition: 0.3s ease;
-}
-
-.card.passion-captain-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 25px rgba(233, 154, 54, 0.3);
-}
-
-/* Captain Badge */
-.passion-captain-badge {
-    display: inline-block;
-    margin-bottom: 15px;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #ffb347, #d97706);
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 900;
-    letter-spacing: 1.5px;
-    border-radius: 30px;
-    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
-}
-
-/* Christy Image */
-.card.passion-captain-card img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-    object-position: top center;
-    border-radius: 14px;
-    border: 2px solid #f3c078;
-}
-
-/* Christy Name */
-.card.passion-captain-card h3 {
-    margin: 18px 0 12px;
-    color: #a65b12;
-    font-size: 23px;
-    font-weight: 800;
-}
-
-/* Detail Button */
-.card.passion-captain-card a {
-    display: inline-block;
-    margin-top: 8px;
-    padding: 10px 22px;
-    background: #d97706;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-    border-radius: 8px;
-    transition: 0.3s ease;
-}
-
-.card.passion-captain-card a:hover {
-    background: #92400e;
-}
-
-/* ========================================
-   DESKTOP BESAR
-======================================== */
-@media (min-width: 1450px) {
-    .member-container {
-        grid-template-columns: repeat(5, 1fr);
-        max-width: 1550px;
-    }
-
-    .card > img,
-    .image-container img {
-        height: 330px;
-    }
-}
-
-/* ========================================
-   LAPTOP
-======================================== */
-@media (max-width: 1200px) {
-    .member-container {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .card > img,
-    .image-container img {
-        height: 300px;
-    }
-}
-
-/* ========================================
-   TABLET
-======================================== */
-@media (max-width: 850px) {
-    header {
-        padding: 12px 15px;
-    }
-
-    .nav-menu {
-        gap: 4px;
-    }
-
-    .nav-menu a {
-        padding: 8px 11px;
-        font-size: 12px;
-    }
-
-    h2 {
-        font-size: 26px;
-    }
-
-    .container {
-        padding: 0 18px;
-    }
-
-    .member-container {
-        width: 95%;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
-
-    .menu {
-        gap: 9px;
-    }
-
-    .btn {
-        padding: 9px 15px;
-        font-size: 13px;
-    }
-
-    .card > img,
-    .image-container img {
-        height: 290px;
-    }
-
-    .card h3 {
-        font-size: 16px;
-    }
-}
-
-/* ========================================
-   HP
-======================================== */
-@media (max-width: 550px) {
-    header {
-        position: relative;
-        padding: 12px;
-    }
-
-    .nav-menu {
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .nav-menu a {
-        width: 100%;
-        text-align: center;
-        font-size: 13px;
-    }
-
-    h2 {
-        font-size: 24px;
-        margin-top: 25px;
-    }
-
-    .breadcrumb {
-        font-size: 12px;
-        margin-bottom: 25px;
-    }
-
-    .container {
-        padding: 0 12px;
-    }
-
-    .menu {
-        gap: 8px;
-        margin-bottom: 30px;
-    }
-
-    .btn {
-        padding: 9px 13px;
-        font-size: 12px;
-    }
-
-    .member-container {
-        width: 94%;
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .card > img,
-    .image-container img {
-        height: 380px;
-    }
-
-    .card h3 {
-        font-size: 17px;
-    }
-
-    .card > a {
-        font-size: 12px;
-        padding: 8px 16px;
-    }
-
-    .badge,
-    .badge.graduated,
-    .card .announcement {
-        top: 10px;
-        left: 10px;
-        padding: 6px 10px;
-        font-size: 9px;
-    }
-
-    .status {
-        font-size: 10px;
-        padding: 5px 12px;
-    }
-
-    .graduation-status {
-        font-size: 11px;
-        padding: 7px 13px;
-    }
-}
-
-/* ========================================
-   HP KECIL
-======================================== */
-@media (max-width: 380px) {
-    .member-container {
-        width: 96%;
-    }
-
-    .card > img,
-    .image-container img {
-        height: 350px;
-    }
-
-    .btn {
-        width: 100%;
-        text-align: center;
-    }
-
-    .menu {
-        flex-direction: column;
-    }
 }
