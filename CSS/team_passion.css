@@ -360,6 +360,21 @@ body {
 }
 
 
+/* TEAM PASSION CAPTAIN BADGE */
+.passion-captain-badge {
+    display: inline-block;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #ffb347, #e67e22);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 30px;
+    border: 1px solid #ffd18a;
+    box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+}
+
 /* =================================
    TABLET
 ================================= */

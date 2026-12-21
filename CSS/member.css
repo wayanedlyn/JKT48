@@ -490,6 +490,193 @@ footer p {
     background: #666666;
 }
 
+/* TEAM DREAM CAPTAIN */
+.card.dream-captain-card {
+    position: relative;
+    padding: 16px;
+    background: linear-gradient(145deg, #effaff, #ffffff);
+    border: 2px solid #56b9dc;
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(40, 160, 200, 0.15);
+    transition: 0.3s ease;
+}
+
+.card.dream-captain-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(40, 160, 200, 0.3);
+}
+
+.card.dream-captain-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 14px;
+    border: 2px solid #8bd4eb;
+}
+
+.card.dream-captain-card h3 {
+    margin: 18px 0 12px;
+    color: #16769a;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+/* Dream Captain Badge */
+.dream-captain-badge {
+    display: inline-block;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #56c5e8, #16769a);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(22, 118, 154, 0.3);
+}
+
+/* =================================
+   FIONY ALVERIA - TEAM LOVE CAPTAIN
+================================= */
+
+.card.love-captain-card {
+    position: relative;
+    padding: 18px;
+    background: linear-gradient(145deg, #fff5f7, #ffffff);
+    border: 2px solid #e85d75;
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(232, 93, 117, 0.18);
+    transition: 0.3s ease;
+}
+
+.card.love-captain-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(232, 93, 117, 0.3);
+}
+
+.card.love-captain-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 14px;
+    border: 2px solid #f2a1b0;
+}
+
+.card.love-captain-card h3 {
+    margin: 18px 0 12px;
+    color: #b83250;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+/* Team Love Captain Badge */
+.love-captain-badge {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #f17c94, #c92f50);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(201, 47, 80, 0.25);
+}
+
+/* Detail Button */
+.card.love-captain-card a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 22px;
+    background: #c92f50;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.card.love-captain-card a:hover {
+    background: #8f1f39;
+}
+
+/* =================================
+   ANGELINA CHRISTY - TEAM PASSION
+================================= */
+
+.card.passion-captain-card {
+    position: relative;
+    padding: 18px;
+    background: linear-gradient(145deg, #fff8ed, #ffffff);
+    border: 2px solid #e99a36;
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(233, 154, 54, 0.18);
+    transition: 0.3s ease;
+}
+
+.card.passion-captain-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(233, 154, 54, 0.3);
+}
+
+/* Captain Badge */
+.passion-captain-badge {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #ffb347, #d97706);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
+}
+
+/* Christy Image */
+.card.passion-captain-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 14px;
+    border: 2px solid #f3c078;
+}
+
+/* Christy Name */
+.card.passion-captain-card h3 {
+    margin: 18px 0 12px;
+    color: #a65b12;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+/* Detail Button */
+.card.passion-captain-card a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 22px;
+    background: #d97706;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.card.passion-captain-card a:hover {
+    background: #92400e;
+}
+
 /* ========================================
    DESKTOP BESAR
 ======================================== */
