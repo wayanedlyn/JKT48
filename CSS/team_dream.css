@@ -518,6 +518,50 @@ body {
     border-radius: 20px;
     box-shadow: 0 3px 8px rgba(169, 35, 104, 0.25);
 }
+/* JKT48 Overall Captain */
+.card.captain {
+    position: relative;
+    border: 2px solid #d4af37;
+    background: linear-gradient(145deg, #fffdf3, #fff);
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+}
+
+.card.captain:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 28px rgba(212, 175, 55, 0.4);
+}
+
+.card.captain img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+}
+
+.card.captain h3 {
+    margin-top: 15px;
+    font-size: 17px;
+    color: #795b12;
+}
+
+/* Captain Badge */
+.badge.captain {
+    display: inline-block;
+    background: linear-gradient(135deg, #f5d76e, #c69b27);
+    color: #3d2c00;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(198, 155, 39, 0.3);
+}
 /* =================================
    TABLET
 ================================= */
