@@ -1,14 +1,7 @@
-/* =========================================
-   TEAM LOVE JKT48
-   ERA FIGHT
-========================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
-
-
-/* =========================================
-   RESET
-========================================= */
+/* ========================================
+   GLOBAL
+======================================== */
 
 * {
     margin: 0;
@@ -16,829 +9,324 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: "Poppins", sans-serif;
-    background: linear-gradient(135deg, #fff5f7, #fff0f5);
-    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #fff8fb);
+    color: #333;
     min-height: 100vh;
 }
 
-
-/* =========================================
-   MENU FILTER
-========================================= */
+/* ========================================
+   FILTER MENU
+======================================== */
 
 .container {
     width: 100%;
     padding: 35px 20px;
-    display: flex;
-    justify-content: center;
 }
 
 .menu {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-
-/* =========================================
-   BUTTON
-========================================= */
-
 .btn {
-    text-decoration: none;
-    padding: 11px 22px;
+    display: inline-block;
+    padding: 12px 23px;
     border-radius: 30px;
-    font-size: 14px;
-    font-weight: 600;
+    text-decoration: none;
     color: white;
-    transition: all 0.3s ease;
-
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
 }
 
-
-/* Semua Member */
-
-.semua {
-    background: #292929;
+.btn.semua {
+    background: linear-gradient(135deg, #d81b60, #ad1457);
 }
 
-
-/* TEAM LOVE - ACTIVE */
-
-.love {
-    background: linear-gradient(135deg, #ff3d6e, #ff78a0);
-    border: 2px solid white;
-    transform: scale(1.05);
+.btn.love {
+    background: linear-gradient(135deg, #f06292, #c2185b);
+    border: 2px solid #ffffff;
 }
 
-
-/* TEAM DREAM */
-
-.dream {
-    background: linear-gradient(135deg, #6c4cff, #9b7bff);
+.btn.dream {
+    background: linear-gradient(135deg, #42a5f5, #1565c0);
 }
 
-
-/* TEAM PASSION */
-
-.passion {
-    background: linear-gradient(135deg, #ff8500, #ffc107);
+.btn.passion {
+    background: linear-gradient(135deg, #ff9800, #e65100);
 }
 
-
-/* TRAINEE */
-
-.trainee {
-    background: linear-gradient(135deg, #00a86b, #36d399);
-}
-
-
-/* VIRTUAL */
-
-.virtual {
-    background: linear-gradient(135deg, #009dff, #00d4ff);
-}
-
-
-/* =========================================
-   MEMBER CONTAINER
-========================================= */
-
-.member-container {
-    width: 90%;
-    max-width: 1350px;
-    margin: 10px auto 70px;
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 28px;
-}
-
-
-/* =========================================
-   CARD
-========================================= */
-
-.card {
-    position: relative;
-    background: #ffffff;
-    border-radius: 20px;
-    overflow: hidden;
-    text-align: center;
-    padding-bottom: 22px;
-
-    border: 1px solid rgba(255, 61, 110, 0.15);
-
-    box-shadow:
-        0 8px 25px rgba(255, 61, 110, 0.1);
-
-    transition: all 0.35s ease;
-}
-
-.card:hover {
-    transform: translateY(-10px);
-
-    box-shadow:
-        0 20px 40px rgba(255, 61, 110, 0.22);
-}
-
-
-/* =========================================
-   MEMBER IMAGE
-========================================= */
-
-.card img {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    display: block;
-
-    transition: transform 0.5s ease;
-}
-
-.card:hover img {
-    transform: scale(1.06);
-}
-
-
-/* =========================================
-   MEMBER NAME
-========================================= */
-
-.card h3 {
-    font-size: 17px;
-    font-weight: 700;
-    color: #292929;
-
-    margin: 18px 10px 5px;
-
-    min-height: 55px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    line-height: 1.4;
-
-    transition: color 0.3s ease;
-}
-
-.card:hover h3 {
-    color: #ff3d6e;
-}
-
-
-/* =========================================
-   JAPANESE NAME
-========================================= */
-
-.jp {
-    display: block;
-    font-size: 12px;
-    font-weight: 500;
-    color: #888;
-    margin-top: 4px;
-}
-
-
-/* =========================================
-   GRADUATED CARD
-========================================= */
-
-.card.grad {
-    border: 2px solid #777;
-    opacity: 0.92;
-}
-
-.card.grad img {
-    filter: grayscale(20%);
-}
-
-
-/* =========================================
-   GRADUATED BADGE
-========================================= */
-
-.badge {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-
-    z-index: 10;
-
-    padding: 7px 14px;
-
-    border-radius: 25px;
-
-    color: white;
-
-    font-size: 11px;
-    font-weight: 700;
-
-    letter-spacing: 0.7px;
-
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-}
-
-.badge.grad {
-    background: linear-gradient(135deg, #555, #222);
-}
-
-/* =========================================
-   NAYLA SUJI - SPECIAL CARD
-========================================= */
-
-.nayla-card {
-    position: relative;
-
-    width: 280px;
-
-    background: #ffffff;
-
-    border-radius: 18px;
-
-    overflow: hidden;
-
-    border: 1px solid #eeeeee;
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-
-    text-align: center;
-
-    transition: all 0.3s ease;
-}
-
-
-/* HOVER CARD */
-
-.nayla-card:hover {
-    transform: translateY(-8px);
-
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
-}
-
-
-/* FOTO NAYLA */
-
-.nayla-card img {
-    display: block;
-
-    width: 100%;
-
-    height: 350px;
-
-    object-fit: cover;
-
-    object-position: center top;
-
-    transition: transform 0.4s ease;
-}
-
-
-/* ZOOM FOTO */
-
-.nayla-card:hover img {
-    transform: scale(1.05);
-}
-
-
-/* NAMA */
-
-.nayla-card h3 {
-    margin: 0;
-
-    padding: 18px 15px 20px;
-
-    color: #222;
-
-    font-size: 18px;
-
-    line-height: 1.5;
-
-    font-weight: 600;
-}
-
-
-/* NAMA JEPANG */
-
-.nayla-card .jp {
-    display: block;
-
-    margin-top: 7px;
-
-    color: #888;
-
-    font-size: 13px;
-
-    font-weight: 400;
-
-    line-height: 1.6;
-}
-
-
-/* LABEL KHUSUS */
-
-.nayla-card::before {
-    content: "Jepang";
-
-    position: absolute;
-
-    top: 15px;
-    left: 15px;
-
-    z-index: 5;
-
-    padding: 6px 12px;
-
-    border-radius: 20px;
-
-    background: #e60012;
-
-    color: #ffffff;
-
-    font-size: 11px;
-
-    font-weight: bold;
-
-    letter-spacing: 1px;
+.btn.trainee {
+    background: linear-gradient(135deg, #8e24aa, #5e35b1);
 }
 
 /* ========================================
-   INDAH CAHYA - SEGERA GRADUATE
+   MEMBER CONTAINER
 ======================================== */
 
-.card:has(.announcement) {
-    position: relative;
-    border: 2px solid #f59e0b;
-    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.18);
-}
-
-.card:has(.announcement):hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 30px rgba(245, 158, 11, 0.30);
-}
-
-/* Badge SEGERA GRADUATE */
-.card .announcement {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    z-index: 10;
-
-    background: #f59e0b;
-    color: #ffffff;
-
-    padding: 7px 13px;
-    border-radius: 20px;
-
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-
-    animation: graduatePulse 2s infinite;
-}
-
-/* Animasi badge */
-@keyframes graduatePulse {
-    0% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.05);
-    }
-
-    100% {
-        transform: scale(1);
-    }
-}
-
-/* Generasi */
-.card .generation {
-    margin: -5px 0 10px;
-
-    color: #777777;
-
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-}
-
-/* Status */
-.card .status.graduating {
-    display: inline-block;
-
-    margin-bottom: 20px;
-    padding: 7px 15px;
-
-    background: #f59e0b;
-    color: #ffffff;
-
-    border-radius: 20px;
-
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-
-    box-shadow: 0 3px 9px rgba(245, 158, 11, 0.30);
-}
-/* =================================
-   STATISTIK STATUS TEAM
-================================= */
-
-.team-stats {
+.member-container {
     width: 100%;
-    max-width: 1500px;
-    margin: 30px auto;
-    padding: 0 20px;
-
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 30px 45px;
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 28px;
-
-    box-sizing: border-box;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
 }
 
+/* ========================================
+   MEMBER CARD
+======================================== */
 
-/* KARTU STATISTIK */
-.stat-card,
-.start-card {
-    min-height: 150px;
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
     background: #ffffff;
-
+    border: 1px solid #f8c9da;
     border-radius: 18px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(194, 24, 91, 0.10);
+    transition: 0.3s ease;
+}
 
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(194, 24, 91, 0.20);
+}
+
+.card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 13px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    width: 100%;
+    min-height: 45px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-
-    transition: all 0.3s ease;
-}
-
-
-/* HOVER */
-.stat-card:hover,
-.start-card:hover {
-    transform: translateY(-5px);
-
-    box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.12);
-}
-
-
-/* JUDUL */
-.stat-card h3,
-.start-card h3 {
-    margin: 0 0 18px;
-
-    font-size: 20px;
+    color: #333;
+    font-size: 16px;
     font-weight: 700;
-
-    color: #555;
-}
-
-
-/* ANGKA */
-.stat-card span,
-.start-card span {
-    font-size: 38px;
-    font-weight: 800;
-
-    color: #ed1b5b;
-}
-
-
-/* =================================
-   WARNA BERDASARKAN STATUS
-================================= */
-
-/* Graduate */
-#graduateCount {
-    color: #6b7280;
-}
-
-/* Resign */
-#resignCount {
-    color: #ef4444;
-}
-
-/* Hiatus */
-#hiatusCount {
-    color: #f59e0b;
-}
-
-/* Aktif */
-#aktifCount {
-    color: #22c55e;
-}
-
-/* Total Member */
-#aktif {
-    color: #ed1b5b;
+    line-height: 1.5;
+    margin-bottom: 10px;
 }
 
 /* ========================================
-   COMING SOON GRADUATION
+   GRADUATED CARD
 ======================================== */
-.graduation-status {
+
+.card.grad {
+    border: 2px solid #9e9e9e;
+    background: linear-gradient(180deg, #f5f5f5, #ffffff);
+}
+
+.badge.grad {
     display: inline-block;
-    margin: 10px auto;
-    padding: 8px 16px;
-
-    background: linear-gradient(135deg, #ff4d6d, #c9184a);
-    color: #ffffff;
-
-    font-size: 13px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-
-    border-radius: 20px;
-    box-shadow: 0 3px 8px rgba(201, 24, 74, 0.3);
-
-    transition: all 0.3s ease;
+    padding: 8px 17px;
+    margin-bottom: 12px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #757575, #424242);
+    color: white;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
-/* Efek Hover */
-.graduation-status:hover {
-    background: linear-gradient(135deg, #c9184a, #ff4d6d);
-    transform: translateY(-2px);
-    box-shadow: 0 5px 12px rgba(201, 24, 74, 0.4);
+/* ========================================
+   TEAM LOVE CAPTAIN - FIONY
+======================================== */
+
+.card.captain-card {
+    border: 2px solid #ec407a;
+    background: linear-gradient(180deg, #fff0f5, #ffffff);
+    box-shadow: 0 6px 20px rgba(236, 64, 122, 0.20);
 }
 
-/* TEAM LOVE CAPTAIN BADGE */
+.card.captain-card:hover {
+    box-shadow: 0 12px 28px rgba(236, 64, 122, 0.35);
+}
+
+.card.captain-card h3 {
+    color: #c2185b;
+}
+
 .captain-badge {
     display: inline-block;
-    padding: 10px 22px;
-    background: linear-gradient(135deg, #e63946, #a4162a);
+    padding: 10px 17px;
+    margin: 5px 0 8px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #f06292, #c2185b);
     color: #ffffff;
-    font-size: 12px;
+    border: 1px solid #f8bbd0;
+    box-shadow: 0 4px 12px rgba(194, 24, 91, 0.25);
+    font-size: 11px;
     font-weight: 900;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    border-radius: 30px;
-    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
-    border: 1px solid #ff8a94;
+    letter-spacing: 1.5px;
 }
 
-/* Responsive Mobile */
-@media (max-width: 480px) {
-    .graduation-status {
-        font-size: 11px;
-        padding: 7px 13px;
-    }
-}   
-/* =================================
-   TABLET
-================================= */
+/* ========================================
+   GRADUATION STATUS
+======================================== */
 
-@media (max-width: 1100px) {
-
-    .team-stats {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-    }
-
+.graduation-status {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px 0 12px;
+    border-radius: 20px;
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffcc80;
+    font-size: 11px;
+    font-weight: 800;
 }
 
+/* ========================================
+   ANNOUNCEMENT
+======================================== */
 
-/* =================================
-   TABLET KECIL
-================================= */
-
-@media (max-width: 750px) {
-
-    .team-stats {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 18px;
-    }
-
-    .stat-card,
-    .start-card {
-        min-height: 130px;
-    }
-
+.announcement {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff9800, #e65100);
+    color: white;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
 }
 
+/* ========================================
+   GENERATION
+======================================== */
 
-/* =================================
-   MOBILE
-================================= */
-
-@media (max-width: 500px) {
-
-    .team-stats {
-        grid-template-columns: 1fr;
-        padding: 0 15px;
-        gap: 15px;
-    }
-
-    .stat-card,
-    .start-card {
-        min-height: 120px;
-    }
-
-    .stat-card h3,
-    .start-card h3 {
-        font-size: 18px;
-        margin-bottom: 12px;
-    }
-
-    .stat-card span,
-    .start-card span {
-        font-size: 32px;
-    }
-
-}
-/* RESPONSIVE */
-
-@media (max-width: 900px) {
-    .team-stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.generation {
+    color: #c2185b;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
 }
 
-@media (max-width: 550px) {
-    .team-stats {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
+/* ========================================
+   MEMBER STATUS
+======================================== */
 
-    .stat-card {
-        min-height: 120px;
-    }
-
-    .stat-card h3 {
-        font-size: 19px;
-    }
-
-    .stat-card span {
-        font-size: 32px;
-    }
-}
-/* Tampilan HP */
-@media (max-width: 550px) {
-    .card .announcement {
-        top: 10px;
-        left: 10px;
-
-        padding: 6px 11px;
-        font-size: 10px;
-    }
-
-    .card .generation {
-        font-size: 12px;
-    }
-
-    .card .status.graduating {
-        padding: 6px 12px;
-        font-size: 10px;
-    }
-}
-/* RESPONSIVE */
-
-@media (max-width: 600px) {
-
-    .nayla-card {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .nayla-card img {
-        height: 330px;
-    }
-
-    .nayla-card h3 {
-        font-size: 16px;
-    }
-
-    .nayla-card .jp {
-        font-size: 12px;
-    }
-
+.status {
+    display: inline-block;
+    padding: 7px 15px;
+    margin: 5px 0 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
-/* =========================================
-   TABLET
-========================================= */
-
-@media (max-width: 992px) {
-
-    .member-container {
-        width: 92%;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-    }
-
-    .card img {
-        height: 280px;
-    }
-
+.status.graduating {
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffcc80;
 }
 
+/* ========================================
+   NAYLA SUJI
+======================================== */
 
-/* =========================================
-   MOBILE
-========================================= */
-
-@media (max-width: 768px) {
-
-    .container {
-        padding: 25px 15px;
-    }
-
-    .menu {
-        gap: 10px;
-    }
-
-    .btn {
-        padding: 9px 15px;
-        font-size: 12px;
-    }
-
-    .member-container {
-        width: 92%;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    .card {
-        border-radius: 15px;
-    }
-
-    .card img {
-        height: 250px;
-    }
-
-    .card h3 {
-        font-size: 14px;
-        min-height: 50px;
-        margin: 13px 6px 8px;
-    }
-
+.card.nayla-card {
+    border: 2px solid #f48fb1;
+    background: linear-gradient(180deg, #fff5f8, #ffffff);
 }
 
-
-/* =========================================
-   SMALL MOBILE
-========================================= */
-
-@media (max-width: 480px) {
-
-    .container {
-        padding: 20px 10px;
-    }
-
-    .member-container {
-        width: 94%;
-        gap: 12px;
-        margin-bottom: 40px;
-    }
-
-    .card {
-        border-radius: 13px;
-        padding-bottom: 15px;
-    }
-
-    .card img {
-        height: 210px;
-    }
-
-    .card h3 {
-        font-size: 12px;
-        min-height: 45px;
-        margin: 10px 5px;
-    }
-
-    .jp {
-        font-size: 9px;
-    }
-
-    .badge {
-        top: 8px;
-        right: 8px;
-
-        padding: 5px 9px;
-
-        font-size: 8px;
-    }
-
+.card.nayla-card h3 {
+    color: #ad1457;
 }
+
+.jp {
+    display: block;
+    margin-top: 5px;
+    color: #888;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ========================================
+   TEAM STATISTICS
+======================================== */
+
+.team-stats {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto 50px;
+    padding: 20px 30px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.stat-card,
+.start-card {
+    padding: 25px 15px;
+    border-radius: 16px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #f8c9da;
+    box-shadow: 0 5px 15px rgba(194, 24, 91, 0.10);
+    transition: 0.3s ease;
+}
+
+.stat-card:hover,
+.start-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(194, 24, 91, 0.18);
+}
+
+.stat-card h3,
+.start-card h3 {
+    margin-bottom: 12px;
+    color: #ad1457;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.stat-card span,
+.start-card span {
+    display: block;
+    color: #c2185b;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.start-card {
+    background: linear-gradient(135deg, #ec407a, #ad1457);
+    border: none;
+}
+
+.start-card h3,
+.start-card span {
+    color: #ffffff;
+}
+
+/* ========================================
+   END
+======================================== */
