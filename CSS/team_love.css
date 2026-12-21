@@ -584,6 +584,21 @@ body {
     box-shadow: 0 5px 12px rgba(201, 24, 74, 0.4);
 }
 
+/* TEAM LOVE CAPTAIN BADGE */
+.captain-badge {
+    display: inline-block;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #e63946, #a4162a);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+    border: 1px solid #ff8a94;
+}
+
 /* Responsive Mobile */
 @media (max-width: 480px) {
     .graduation-status {
@@ -720,6 +735,7 @@ body {
     }
 
 }
+
 /* =========================================
    TABLET
 ========================================= */
