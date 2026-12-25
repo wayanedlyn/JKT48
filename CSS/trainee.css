@@ -1,82 +1,93 @@
 
 /* =========================================
-   TRAINEE JKT48
-   THEME: PURPLE & PINK
+   TRAINEE JKT48 - ERA FIGHT
+   WHITE THEME
 ========================================= */
 
-/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* BODY */
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #f3e5f5, #e1bee7);
-    color: #333;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    color: #222222;
     min-height: 100vh;
-    padding-bottom: 40px;
+    padding: 30px 20px;
 }
 
 /* =========================================
-   MENU FILTER
+   CONTAINER
 ========================================= */
 
 .container {
-    width: 100%;
-    padding: 30px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    max-width: 1250px;
+    margin: 0 auto;
 }
+
+/* =========================================
+   MENU NAVIGASI
+========================================= */
 
 .menu {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 30px;
+    gap: 15px;
+    margin-bottom: 40px;
 }
 
 .btn {
     display: inline-block;
-    padding: 12px 22px;
-    border-radius: 25px;
+    padding: 12px 25px;
     text-decoration: none;
-    color: white;
+    color: #ffffff;
     font-size: 14px;
-    font-weight: bold;
-    transition: 0.3s ease;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    font-weight: 700;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+/* SEMUA MEMBER */
+
+.semua {
+    background: #555555;
+}
+
+/* TEAM LOVE */
+
+.love {
+    background: #e91e63;
+}
+
+/* TEAM DREAM */
+
+.dream {
+    background: #2196f3;
+}
+
+/* TEAM PASSION */
+
+.passion {
+    background: #ff9800;
+}
+
+/* TRAINEE */
+
+.trainee {
+    background: #9c27b0;
+    border: 2px solid #7b1fa2;
+    box-shadow: 0 3px 10px rgba(156, 39, 176, 0.2);
 }
 
 .btn:hover {
     transform: translateY(-4px);
-    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
-}
-
-/* MENU COLORS */
-.btn.semua {
-    background: #555;
-}
-
-.btn.love {
-    background: #e84393;
-}
-
-.btn.dream {
-    background: #2878d0;
-}
-
-.btn.passion {
-    background: #ef8c00;
-}
-
-.btn.trainee {
-    background: linear-gradient(135deg, #9c27b0, #6a1b9a);
+    filter: brightness(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
 /* =========================================
@@ -84,12 +95,10 @@ body {
 ========================================= */
 
 .member-container {
-    width: 90%;
-    max-width: 1250px;
-    margin: 0 auto 40px;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 25px;
+    margin-bottom: 50px;
 }
 
 /* =========================================
@@ -97,102 +106,137 @@ body {
 ========================================= */
 
 .card {
-    position: relative;
     background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 15px;
     padding: 15px;
-    border-radius: 16px;
     text-align: center;
     overflow: hidden;
-    border: 2px solid #e1bee7;
-    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.12);
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(106, 27, 154, 0.22);
-    border-color: #ab47bc;
+    border-color: #9c27b0;
+    box-shadow: 0 10px 25px rgba(156, 39, 176, 0.15);
 }
 
+/* FOTO MEMBER */
+
 .card img {
-    display: block;
     width: 100%;
     height: 260px;
     object-fit: cover;
     object-position: center top;
-    border-radius: 12px;
-    margin-bottom: 14px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background: #f1f1f1;
+    transition: transform 0.3s ease;
 }
 
+.card:hover img {
+    transform: scale(1.02);
+}
+
+/* NAMA MEMBER */
+
 .card h3 {
-    color: #6a1b9a;
     font-size: 16px;
-    font-weight: bold;
+    font-weight: 700;
     line-height: 1.5;
-    margin: 8px 0;
+    margin-bottom: 10px;
+    color: #222222;
+    min-height: 48px;
 }
 
 /* =========================================
-   STATUS RESIGN
+   STATUS MEMBER
 ========================================= */
 
 .status {
     display: inline-block;
-    margin-top: 10px;
-    padding: 7px 16px;
-    border-radius: 20px;
+    padding: 6px 13px;
     font-size: 11px;
     font-weight: bold;
-    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
 }
 
-/* RESIGN BADGE */
-.status.resign {
-    background: #d32f2f;
-    color: #ffffff;
-    box-shadow: 0 3px 8px rgba(211, 47, 47, 0.2);
+/* MEMBER INTI */
+
+.member-inti {
+    background: #e8f8ef;
+    color: #168348;
+    border: 1px solid #2ecc71;
+}
+
+/* RESIGN */
+
+.resign {
+    background: #fdecea;
+    color: #d63031;
+    border: 1px solid #e74c3c;
+}
+
+/* TANGGAL STATUS */
+
+.card span {
+    display: block;
+    font-size: 12px;
+    color: #777777;
+    margin-top: 3px;
 }
 
 /* =========================================
-   TEAM STATISTICS
+   STATISTIK TEAM
 ========================================= */
 
 .team-stats {
-    width: 90%;
     max-width: 1100px;
-    margin: 40px auto 20px;
+    margin: 0 auto 30px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 18px;
 }
 
 /* STAT CARD */
-.stat-card {
+
+.stat-card,
+.start-card {
     background: #ffffff;
-    padding: 22px 12px;
-    text-align: center;
+    border: 1px solid #e5e5e5;
     border-radius: 15px;
-    border: 2px solid #e1bee7;
-    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.1);
-    transition: 0.3s ease;
+    padding: 25px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
 }
 
-.stat-card:hover {
+.stat-card:hover,
+.start-card:hover {
     transform: translateY(-5px);
-    border-color: #ab47bc;
+    border-color: #9c27b0;
 }
 
-.stat-card h3 {
-    color: #6a1b9a;
+/* JUDUL STATISTIK */
+
+.stat-card h3,
+.start-card h3 {
     font-size: 15px;
+    color: #555555;
     margin-bottom: 12px;
 }
 
-.stat-card span {
+/* ANGKA STATISTIK */
+
+.stat-card span,
+.start-card span {
     display: block;
-    color: #8e24aa;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: bold;
+    color: #222222;
 }
 
 /* =========================================
@@ -200,29 +244,161 @@ body {
 ========================================= */
 
 .start-card {
-    background: linear-gradient(135deg, #9c27b0, #6a1b9a);
-    padding: 22px 12px;
-    text-align: center;
-    border-radius: 15px;
-    color: white;
-    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.25);
-    transition: 0.3s ease;
-}
-
-.start-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(106, 27, 154, 0.3);
+    background: linear-gradient(135deg, #9c27b0, #7b1fa2);
+    border: 1px solid #7b1fa2;
 }
 
 .start-card h3 {
-    color: white;
-    font-size: 15px;
-    margin-bottom: 12px;
+    color: #ffffff;
 }
 
 .start-card span {
-    display: block;
-    color: white;
-    font-size: 30px;
+    color: #ffffff;
+}
+/* TANGGAL NAIK MEMBER INTI */
+.card > span {
+    display: inline-block;
+    background: #eee8ff;
+    color: #6c3483;
+    padding: 6px 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    font-size: 11px;
     font-weight: bold;
+    border: 1px solid #d7bde2;
+}
+/* =========================================
+   RESPONSIVE LAPTOP / TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .member-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .team-stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 800px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .member-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .card img {
+        height: 230px;
+    }
+
+    .card h3 {
+        font-size: 14px;
+    }
+
+    .team-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
+
+@media (max-width: 550px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .menu {
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .member-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card {
+        padding: 9px;
+        border-radius: 12px;
+    }
+
+    .card img {
+        height: 190px;
+        border-radius: 8px;
+    }
+
+    .card h3 {
+        font-size: 13px;
+        min-height: 40px;
+    }
+
+    .status {
+        font-size: 9px;
+        padding: 5px 9px;
+    }
+
+    .card span {
+        font-size: 10px;
+    }
+
+    .team-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat-card,
+    .start-card {
+        padding: 18px 10px;
+    }
+
+    .stat-card h3,
+    .start-card h3 {
+        font-size: 13px;
+    }
+
+    .stat-card span,
+    .start-card span {
+        font-size: 25px;
+    }
+
+}
+
+/* =========================================
+   HP KECIL
+========================================= */
+
+@media (max-width: 350px) {
+
+    .member-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 300px;
+    }
+
+    .team-stats {
+        grid-template-columns: 1fr;
+    }
+
 }
