@@ -1,61 +1,324 @@
 
-/* ================================
-   MEMBER CARD JKT48
-================================ */
+/* ==========================================
+   JKT48 MEMBER WEBSITE
+   MEMBER CARD - FULL CSS
+========================================== */
 
+/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #fff;
+    background: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.nav-left img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.nav-left h2 {
+    font-size: 25px;
+    color: #d71975;
+    font-weight: 800;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #d71975;
+}
+
+.nav-login a {
+    text-decoration: none;
+    color: #d71975;
+    font-weight: bold;
+}
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.member-header {
+    text-align: center;
+    padding: 65px 20px 35px;
+    background: linear-gradient(135deg, #fff0f6, #fff8ed);
+}
+
+.member-header span {
+    color: #d71975;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.member-header h1 {
+    font-size: 38px;
+    margin: 10px 0;
+    color: #282828;
+}
+
+.member-header p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.member-statistics {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: #ffffff;
+    padding: 25px 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    border: 1px solid #eeeeee;
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.stat-card span {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.stat-card.active span {
+    color: #159447;
+}
+
+.stat-card.graduate span {
+    color: #3269c8;
+}
+
+.stat-card.resign span {
+    color: #d93636;
+}
+
+.stat-card.hiatus span {
+    color: #d88713;
+}
+
+/* ==========================================
+   FILTER MEMBER
+========================================== */
+
+.member-filter {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filter-button {
+    border: none;
+    padding: 12px 23px;
+    border-radius: 30px;
+    background: #f1f1f1;
+    color: #555;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: linear-gradient(120deg, #e41475, #9223a5);
+    color: #ffffff;
+}
+
+/* ==========================================
+   SEARCH MEMBER
+========================================== */
+
+.member-search {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.member-search input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #dddddd;
+    border-radius: 30px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.member-search input:focus {
+    border-color: #d71975;
+    box-shadow: 0 0 8px rgba(215,25,117,0.15);
+}
+
+/* ==========================================
+   MEMBER SECTION
+========================================== */
+
+.member-section {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.member-section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.member-section-title span {
+    color: #d71975;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.member-section-title h2 {
+    font-size: 30px;
+    margin-top: 8px;
     color: #333;
 }
 
-/* Container Member */
-.member-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 350px));
-    justify-content: center;
-    gap: 30px;
-    padding: 35px 20px;
+.member-section-title p {
+    color: #888;
+    font-size: 14px;
 }
 
-/* Card Member */
+/* ==========================================
+   MEMBER GRID
+========================================== */
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+/* ==========================================
+   MEMBER CARD
+========================================== */
+
 .member-card {
     background: #ffffff;
+    padding: 12px;
     border-radius: 18px;
-    padding: 15px;
     text-align: center;
-    transition: 0.3s ease;
     overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
 .member-card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
 }
 
-/* Badge Team */
+/* ==========================================
+   BADGE TEAM
+========================================== */
+
 .member-badge {
     display: inline-block;
+    margin: 5px 0 20px;
+    padding: 15px 25px;
+    border-radius: 40px;
+    color: #ffffff;
     background: linear-gradient(135deg, #ffb347, #ed8520);
-    color: white;
-    padding: 17px 25px;
-    border-radius: 50px;
-    font-size: 14px;
-    font-weight: bold;
+    font-size: 13px;
+    font-weight: 800;
     letter-spacing: 3px;
-    margin-bottom: 20px;
-    box-shadow: 0 5px 15px rgba(255, 153, 51, 0.2);
+    box-shadow: 0 5px 15px rgba(255,153,51,0.2);
 }
 
-/* Foto Member */
+.member-badge.dream {
+    background: linear-gradient(135deg, #e7a23b, #f07821);
+}
+
+.member-badge.love {
+    background: linear-gradient(135deg, #f24b9c, #bd176d);
+}
+
+.member-badge.passion {
+    background: linear-gradient(135deg, #ffb347, #ed8520);
+}
+
+/* ==========================================
+   MEMBER PHOTO
+========================================== */
+
 .member-photo {
     width: 100%;
-    height: 420px;
+    height: 350px;
     overflow: hidden;
     border-radius: 15px;
     background: #f3f3f3;
@@ -64,34 +327,60 @@ body {
 .member-photo img {
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: cover;
     object-position: center top;
-    transition: 0.4s ease;
+    transition: transform 0.5s ease;
 }
 
 .member-card:hover .member-photo img {
-    transform: scale(1.04);
+    transform: scale(1.05);
 }
 
-/* Informasi Member */
+/* ==========================================
+   MEMBER INFORMATION
+========================================== */
+
 .member-info {
-    padding: 22px 10px 10px;
+    padding: 20px 10px 15px;
 }
 
 .member-info h3 {
-    font-size: 23px;
-    font-weight: 700;
-    margin-bottom: 20px;
-    color: #333;
+    color: #333333;
+    font-size: 21px;
+    font-weight: 750;
+    margin-bottom: 10px;
 }
 
-/* Status Member */
-.member-status {
+.member-info p {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* GENERATION */
+.member-generation {
     display: inline-block;
-    padding: 7px 15px;
+    color: #d71975;
+    background: #fff0f6;
+    padding: 6px 14px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* ==========================================
+   STATUS MEMBER
+========================================== */
+
+.member-status {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
     margin-bottom: 15px;
 }
 
@@ -115,36 +404,188 @@ body {
     color: #d88713;
 }
 
-/* Tombol Detail */
+/* ==========================================
+   DETAIL BUTTON
+========================================== */
+
 .member-button {
     display: inline-block;
     text-decoration: none;
-    background: linear-gradient(120deg, #e41475, #9223a5);
-    color: white;
-    padding: 15px 35px;
+    padding: 13px 35px;
     border-radius: 40px;
+    color: #ffffff;
+    background: linear-gradient(120deg, #e41475, #9223a5);
     font-size: 16px;
     font-weight: bold;
     transition: 0.3s ease;
+    margin-top: 5px;
 }
 
 .member-button:hover {
     background: linear-gradient(120deg, #b90c60, #70158c);
     transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(180,20,120,0.2);
 }
 
-/* Responsive */
+/* ==========================================
+   EMPTY RESULT
+========================================== */
+
+.no-member {
+    display: none;
+    text-align: center;
+    padding: 40px 15px;
+    color: #888;
+    font-size: 15px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    margin-top: 70px;
+    background: #25202a;
+    color: #ffffff;
+    padding: 45px 7% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.footer-brand h2 {
+    color: #ff5ba5;
+    margin: 10px 0;
+}
+
+.footer-brand p {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    margin-bottom: 10px;
+    color: #ff80b8;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff5ba5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #49404d;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .member-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .member-statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .member-photo {
+        height: 320px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
 @media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .member-header {
+        padding: 45px 15px 30px;
+    }
+
+    .member-header h1 {
+        font-size: 28px;
+    }
+
+    .member-header p {
+        font-size: 13px;
+    }
+
+    .member-statistics {
+        gap: 12px;
+        padding: 0 15px;
+    }
+
+    .stat-card {
+        padding: 18px 10px;
+    }
+
+    .stat-card span {
+        font-size: 26px;
+    }
 
     .member-container {
         grid-template-columns: 1fr;
-        padding: 20px;
+        gap: 25px;
+        max-width: 390px;
+        margin: auto;
     }
 
     .member-card {
-        max-width: 380px;
         width: 100%;
-        margin: auto;
     }
 
     .member-photo {
@@ -157,6 +598,40 @@ body {
 
     .member-badge {
         font-size: 12px;
-        padding: 15px 20px;
+        padding: 14px 20px;
+    }
+
+    .member-section-title h2 {
+        font-size: 25px;
+    }
+
+    .filter-button {
+        padding: 10px 17px;
+        font-size: 12px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .member-photo {
+        height: 350px;
+    }
+
+    .member-info h3 {
+        font-size: 19px;
+    }
+
+    .member-button {
+        padding: 12px 28px;
+        font-size: 14px;
     }
 }
