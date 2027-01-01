@@ -1,10 +1,30 @@
 
-/* ==========================================
-   JKT48 MEMBER WEBSITE
-   MEMBER CARD - FULL CSS
-========================================== */
+/* =====================================================
+   JKT48 FAN WEBSITE
+   MAIN CSS
+   File: style.css
+===================================================== */
 
-/* RESET */
+/* =========================
+   1. RESET & GLOBAL
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #e91e63;
+    --primary-dark: #c2185b;
+    --secondary: #ff80ab;
+    --pink-light: #fff0f5;
+    --white: #ffffff;
+    --dark: #25212a;
+    --gray: #777777;
+    --light-gray: #f7f7f9;
+    --border: #eeeeee;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -13,32 +33,53 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #ffffff;
-    color: #333333;
-    line-height: 1.6;
+    font-family: 'Poppins', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.7;
+    overflow-x: hidden;
 }
 
-/* ==========================================
-   NAVBAR
-========================================== */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
 
 .navbar {
     width: 100%;
     min-height: 75px;
     padding: 12px 5%;
+    background: var(--white);
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    background: #ffffff;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
     position: sticky;
     top: 0;
     z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    transition: var(--transition);
+}
+
+.navbar.scrolled {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.13);
 }
 
 .nav-left {
@@ -55,281 +96,492 @@ body {
 }
 
 .nav-left h2 {
+    color: var(--primary);
     font-size: 25px;
-    color: #d71975;
     font-weight: 800;
+    letter-spacing: 1px;
 }
 
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 18px;
+    justify-content: center;
+    gap: 17px;
     flex-wrap: wrap;
 }
 
 .nav-menu a {
-    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
     color: #444;
+    transition: var(--transition);
+    position: relative;
+    white-space: nowrap;
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: var(--transition);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--primary);
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+    width: 100%;
+}
+
+.nav-login {
+    flex-shrink: 0;
+}
+
+.login-icon {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--primary);
     font-size: 13px;
     font-weight: 600;
-    transition: 0.3s;
 }
 
-.nav-menu a:hover {
-    color: #d71975;
+.login-icon i {
+    font-size: 23px;
 }
 
-.nav-login a {
-    text-decoration: none;
-    color: #d71975;
-    font-weight: bold;
+.login-icon:hover {
+    color: var(--primary-dark);
 }
 
-/* ==========================================
-   PAGE HEADER
-========================================== */
+/* MOBILE MENU */
 
-.member-header {
-    text-align: center;
-    padding: 65px 20px 35px;
-    background: linear-gradient(135deg, #fff0f6, #fff8ed);
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-size: 25px;
+    cursor: pointer;
 }
 
-.member-header span {
-    color: #d71975;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 4px;
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #241522;
 }
 
-.member-header h1 {
-    font-size: 38px;
-    margin: 10px 0;
-    color: #282828;
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
 }
 
-.member-header p {
-    color: #777;
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 8, 20, 0.85),
+        rgba(20, 8, 20, 0.5),
+        rgba(20, 8, 20, 0.15)
+    );
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 70px 8%;
+    color: var(--white);
+}
+
+.hero-small {
+    display: inline-block;
+    color: #ff8eb5;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
     font-size: 15px;
+    max-width: 560px;
+    color: #f1e8ed;
+    margin-bottom: 30px;
 }
 
-/* ==========================================
-   STATISTICS
-========================================== */
-
-.member-statistics {
-    max-width: 1100px;
-    margin: 35px auto;
-    padding: 0 20px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.stat-card {
-    background: #ffffff;
-    padding: 25px 15px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
-    border: 1px solid #eeeeee;
-}
-
-.stat-card h3 {
+.hero-button {
+    display: inline-block;
+    padding: 13px 30px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 30px;
     font-size: 14px;
-    color: #777;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.hero-button:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(233, 30, 99, 0.25);
+}
+
+/* =========================
+   4. SECTION TITLE
+========================= */
+
+.section-title {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+    padding: 0 15px;
+}
+
+.section-title span {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: inline-block;
     margin-bottom: 8px;
 }
 
-.stat-card span {
+.section-title h2 {
     font-size: 32px;
     font-weight: 800;
+    color: var(--dark);
+    line-height: 1.3;
+    margin-bottom: 12px;
 }
 
-.stat-card.active span {
-    color: #159447;
-}
-
-.stat-card.graduate span {
-    color: #3269c8;
-}
-
-.stat-card.resign span {
-    color: #d93636;
-}
-
-.stat-card.hiatus span {
-    color: #d88713;
-}
-
-/* ==========================================
-   FILTER MEMBER
-========================================== */
-
-.member-filter {
-    max-width: 1100px;
-    margin: 35px auto;
-    padding: 0 20px;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.filter-button {
-    border: none;
-    padding: 12px 23px;
-    border-radius: 30px;
-    background: #f1f1f1;
-    color: #555;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.filter-button:hover,
-.filter-button.active {
-    background: linear-gradient(120deg, #e41475, #9223a5);
-    color: #ffffff;
-}
-
-/* ==========================================
-   SEARCH MEMBER
-========================================== */
-
-.member-search {
-    max-width: 500px;
-    margin: 25px auto;
-    padding: 0 20px;
-}
-
-.member-search input {
-    width: 100%;
-    padding: 15px 20px;
-    border: 1px solid #dddddd;
-    border-radius: 30px;
-    outline: none;
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.member-search input:focus {
-    border-color: #d71975;
-    box-shadow: 0 0 8px rgba(215,25,117,0.15);
-}
-
-/* ==========================================
-   MEMBER SECTION
-========================================== */
-
-.member-section {
-    max-width: 1200px;
-    margin: 45px auto;
-    padding: 0 20px;
-}
-
-.member-section-title {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.member-section-title span {
-    color: #d71975;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 4px;
-}
-
-.member-section-title h2 {
-    font-size: 30px;
-    margin-top: 8px;
-    color: #333;
-}
-
-.member-section-title p {
-    color: #888;
+.section-title p {
+    color: var(--gray);
     font-size: 14px;
 }
 
-/* ==========================================
-   MEMBER GRID
-========================================== */
+/* =========================
+   5. UPCOMING SHOWS
+========================= */
 
-.member-container {
+.upcoming {
+    padding: 85px 7%;
+    background: var(--white);
+}
+
+.upcoming-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.show-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.show-card:hover,
+.show-card.card-hover {
+    transform: translateY(-7px);
+    border-color: var(--secondary);
+}
+
+.show-date {
+    min-width: 75px;
+    min-height: 85px;
+    background: var(--pink-light);
+    color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
-    align-items: stretch;
+    border-radius: 12px;
 }
 
-/* ==========================================
-   MEMBER CARD
-========================================== */
-
-.member-card {
-    background: #ffffff;
-    padding: 12px;
-    border-radius: 18px;
-    text-align: center;
-    overflow: hidden;
-    transition: 0.3s ease;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-}
-
-.member-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
-}
-
-/* ==========================================
-   BADGE TEAM
-========================================== */
-
-.member-badge {
-    display: inline-block;
-    margin: 5px 0 20px;
-    padding: 15px 25px;
-    border-radius: 40px;
-    color: #ffffff;
-    background: linear-gradient(135deg, #ffb347, #ed8520);
-    font-size: 13px;
+.show-date span {
+    font-size: 30px;
     font-weight: 800;
-    letter-spacing: 3px;
-    box-shadow: 0 5px 15px rgba(255,153,51,0.2);
+    line-height: 1.2;
 }
 
-.member-badge.dream {
-    background: linear-gradient(135deg, #e7a23b, #f07821);
+.show-date small {
+    font-size: 12px;
+    font-weight: 700;
 }
 
-.member-badge.love {
-    background: linear-gradient(135deg, #f24b9c, #bd176d);
+.show-info {
+    min-width: 0;
 }
 
-.member-badge.passion {
-    background: linear-gradient(135deg, #ffb347, #ed8520);
+.show-category {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
 }
 
-/* ==========================================
-   MEMBER PHOTO
-========================================== */
+.show-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
 
-.member-photo {
+.show-info p {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.birthday-image {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 8px 0;
+    border: 3px solid var(--secondary);
+}
+
+/* =========================
+   6. OFFICIAL FANCLUB
+========================= */
+
+.ofc {
+    padding: 85px 7%;
+    background: var(--pink-light);
+}
+
+.ofc-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.ofc-item {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.ofc-item:hover,
+.ofc-item.hovered {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(233, 30, 99, 0.15);
+}
+
+.ofc-item img {
     width: 100%;
-    height: 350px;
+    height: 145px;
+    object-fit: contain;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+.ofc-item h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: var(--dark);
+}
+
+.ofc-item p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+/* =========================
+   7. NEWS SECTION
+========================= */
+
+.news-section {
+    padding: 85px 7%;
+    background: var(--white);
+}
+
+.news-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.news-card {
     overflow: hidden;
     border-radius: 15px;
-    background: #f3f3f3;
+    background: var(--white);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.news-card:hover,
+.news-card.hovered {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.news-card > img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: var(--light-gray);
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-category {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.news-category.other {
+    background: #fff0d9;
+    color: #b87500;
+}
+
+.news-category.theater {
+    background: #ffe6ef;
+    color: var(--primary);
+}
+
+.news-content h3 {
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 70px;
+    margin-bottom: 15px;
+}
+
+.news-date {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* =========================
+   8. SECTION BUTTON
+========================= */
+
+.section-button {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 12px 30px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.section-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   9. MEMBER HIGHLIGHT
+========================= */
+
+.member-highlight {
+    padding: 85px 7%;
+    background: var(--pink-light);
+}
+
+.member-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.member-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.member-card:hover,
+.member-card.hovered {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(233, 30, 99, 0.16);
+}
+
+.member-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    background: var(--primary);
+    color: var(--white);
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.member-photo {
+    height: 300px;
+    overflow: hidden;
+    background: #f6eaf0;
 }
 
 .member-photo img {
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
-    object-position: center top;
     transition: transform 0.5s ease;
 }
 
@@ -337,141 +589,169 @@ body {
     transform: scale(1.05);
 }
 
-/* ==========================================
-   MEMBER INFORMATION
-========================================== */
-
 .member-info {
-    padding: 20px 10px 15px;
+    padding: 22px;
+    text-align: center;
+}
+
+.member-info span {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
 .member-info h3 {
-    color: #333333;
-    font-size: 21px;
-    font-weight: 750;
-    margin-bottom: 10px;
+    font-size: 19px;
+    margin: 8px 0;
 }
 
 .member-info p {
-    color: #777777;
-    font-size: 14px;
-    margin-bottom: 12px;
+    font-size: 13px;
+    color: var(--gray);
 }
 
-/* GENERATION */
-.member-generation {
-    display: inline-block;
-    color: #d71975;
-    background: #fff0f6;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 12px;
+/* =========================
+   10. GENERATION
+========================= */
+
+.generation {
+    padding: 85px 7%;
+    background: var(--white);
 }
 
-/* ==========================================
-   STATUS MEMBER
-========================================== */
-
-.member-status {
-    display: inline-block;
-    padding: 7px 16px;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 15px;
+.generation-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
 }
 
-.member-status.active {
-    background: #e4f8eb;
-    color: #159447;
-}
-
-.member-status.graduate {
-    background: #e7efff;
-    color: #3269c8;
-}
-
-.member-status.resign {
-    background: #ffe6e6;
-    color: #d93636;
-}
-
-.member-status.hiatus {
-    background: #fff0d9;
-    color: #d88713;
-}
-
-/* ==========================================
-   DETAIL BUTTON
-========================================== */
-
-.member-button {
-    display: inline-block;
-    text-decoration: none;
-    padding: 13px 35px;
-    border-radius: 40px;
-    color: #ffffff;
-    background: linear-gradient(120deg, #e41475, #9223a5);
-    font-size: 16px;
-    font-weight: bold;
-    transition: 0.3s ease;
-    margin-top: 5px;
-}
-
-.member-button:hover {
-    background: linear-gradient(120deg, #b90c60, #70158c);
-    transform: scale(1.05);
-    box-shadow: 0 5px 15px rgba(180,20,120,0.2);
-}
-
-/* ==========================================
-   EMPTY RESULT
-========================================== */
-
-.no-member {
-    display: none;
+.generation-grid a {
+    min-height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 40px 15px;
-    color: #888;
-    font-size: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e91e63, #ff80ab);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 15px rgba(233, 30, 99, 0.15);
+    transition: var(--transition);
 }
 
-/* ==========================================
-   FOOTER
-========================================== */
+.generation-grid a:hover,
+.generation-grid a.hovered {
+    transform: translateY(-6px) scale(1.03);
+    background: linear-gradient(135deg, #c2185b, #e91e63);
+}
+
+/* =========================
+   11. JKT48 THEATER
+========================= */
+
+.theater {
+    min-height: 420px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+    background:
+        linear-gradient(rgba(32, 8, 24, 0.75), rgba(32, 8, 24, 0.8)),
+        url("../Image/JKT48 Member.jpg") center/cover no-repeat;
+}
+
+.theater-content {
+    max-width: 750px;
+}
+
+.theater-content > span {
+    font-size: 12px;
+    font-weight: 700;
+    color: #ff9cbe;
+    letter-spacing: 4px;
+}
+
+.theater-content h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.theater-content p {
+    font-size: 14px;
+    color: #f3e9ef;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   12. FAN LETTER & GIFT
+========================= */
+
+.gift {
+    padding: 85px 7%;
+    text-align: center;
+    background: var(--pink-light);
+}
+
+.gift-button {
+    display: inline-block;
+    padding: 13px 32px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.gift-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   13. FOOTER
+========================= */
 
 footer {
-    margin-top: 70px;
-    background: #25202a;
-    color: #ffffff;
-    padding: 45px 7% 20px;
+    background: #21151e;
+    color: var(--white);
 }
 
 .footer-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 40px;
     max-width: 1200px;
     margin: auto;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
 }
 
 .footer-brand img {
     width: 55px;
     height: 55px;
     object-fit: contain;
+    margin-bottom: 10px;
 }
 
 .footer-brand h2 {
-    color: #ff5ba5;
-    margin: 10px 0;
+    color: #ff80ab;
+    font-size: 25px;
+    margin-bottom: 10px;
 }
 
 .footer-brand p {
-    color: #bbbbbb;
-    font-size: 14px;
+    color: #c7b8c2;
+    font-size: 13px;
 }
 
 .footer-links {
@@ -481,67 +761,106 @@ footer {
 }
 
 .footer-links h3 {
+    font-size: 16px;
     margin-bottom: 10px;
-    color: #ff80b8;
+    color: #ff80ab;
 }
 
 .footer-links a {
-    text-decoration: none;
-    color: #cccccc;
-    font-size: 14px;
-    transition: 0.3s;
+    color: #d6cbd2;
+    font-size: 12px;
+    transition: var(--transition);
 }
 
 .footer-links a:hover {
-    color: #ff5ba5;
+    color: #ff80ab;
+    padding-left: 5px;
 }
 
 .footer-bottom {
-    border-top: 1px solid #49404d;
-    margin-top: 35px;
-    padding-top: 20px;
+    padding: 20px 7%;
     text-align: center;
-    color: #aaaaaa;
-    font-size: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* ==========================================
-   RESPONSIVE TABLET
-========================================== */
+.footer-bottom p {
+    color: #b9aab4;
+    font-size: 11px;
+    margin: 4px 0;
+}
 
-@media (max-width: 900px) {
+/* =========================
+   14. BACK TO TOP
+========================= */
+
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: var(--transition);
+    box-shadow: 0 5px 15px rgba(233, 30, 99, 0.3);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--primary-dark);
+    transform: translateY(-5px);
+}
+
+/* =========================
+   15. SCROLL REVEAL
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   16. IMAGE LOADING
+========================= */
+
+.image-loaded {
+    opacity: 1;
+}
+
+.image-error {
+    object-fit: contain;
+    background: #f1f1f1;
+}
+
+/* =========================
+   17. RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 1100px) {
 
     .navbar {
         flex-wrap: wrap;
-    }
-
-    .nav-menu {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-    }
-
-    .member-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .member-statistics {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .member-photo {
-        height: 320px;
-    }
-}
-
-/* ==========================================
-   RESPONSIVE MOBILE
-========================================== */
-
-@media (max-width: 600px) {
-
-    .navbar {
-        padding: 12px 15px;
+        gap: 15px;
     }
 
     .nav-menu {
@@ -552,61 +871,258 @@ footer {
         font-size: 11px;
     }
 
-    .member-header {
-        padding: 45px 15px 30px;
+    .upcoming-container {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .member-header h1 {
-        font-size: 28px;
+    .ofc-container {
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    .member-header p {
+    .news-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .generation-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =========================
+   18. RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: 70px;
+        padding: 10px 5%;
+        flex-wrap: nowrap;
+    }
+
+    .nav-left img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .nav-left h2 {
+        font-size: 21px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        max-height: 75vh;
+        overflow-y: auto;
+        background: var(--white);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 5%;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 12px 5px;
+        border-bottom: 1px solid var(--border);
         font-size: 13px;
     }
 
-    .member-statistics {
-        gap: 12px;
-        padding: 0 15px;
+    .nav-menu a::after {
+        display: none;
     }
 
-    .stat-card {
-        padding: 18px 10px;
+    .nav-login {
+        margin-left: 5px;
     }
 
-    .stat-card span {
-        font-size: 26px;
+    .login-icon span {
+        display: none;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero-content {
+        padding: 60px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .upcoming,
+    .ofc,
+    .news-section,
+    .member-highlight,
+    .generation,
+    .gift {
+        padding: 65px 5%;
+    }
+
+    .upcoming-container {
+        grid-template-columns: 1fr;
+    }
+
+    .ofc-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .news-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .member-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .member-photo {
+        height: 230px;
+    }
+
+    .member-info h3 {
+        font-size: 15px;
+    }
+
+    .generation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .theater-content h2 {
+        font-size: 32px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+        padding: 50px 6%;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =========================
+   19. SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .section-title h2 {
+        font-size: 23px;
+    }
+
+    .section-title p {
+        font-size: 12px;
+    }
+
+    .ofc-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ofc-item {
+        padding: 17px 12px;
+    }
+
+    .ofc-item img {
+        height: 100px;
+    }
+
+    .ofc-item h3 {
+        font-size: 13px;
+    }
+
+    .ofc-item p {
+        font-size: 10px;
+    }
+
+    .news-container {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card > img {
+        height: 200px;
+    }
+
+    .news-content h3 {
+        min-height: auto;
     }
 
     .member-container {
         grid-template-columns: 1fr;
-        gap: 25px;
-        max-width: 390px;
-        margin: auto;
-    }
-
-    .member-card {
-        width: 100%;
+        max-width: 350px;
     }
 
     .member-photo {
-        height: 420px;
+        height: 300px;
     }
 
-    .member-info h3 {
-        font-size: 21px;
+    .generation-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
     }
 
-    .member-badge {
-        font-size: 12px;
-        padding: 14px 20px;
+    .generation-grid a {
+        min-height: 70px;
+        font-size: 11px;
     }
 
-    .member-section-title h2 {
-        font-size: 25px;
+    .show-card {
+        padding: 17px;
+        gap: 15px;
     }
 
-    .filter-button {
-        padding: 10px 17px;
+    .show-date {
+        min-width: 65px;
+        min-height: 75px;
+    }
+
+    .show-info h3 {
+        font-size: 14px;
+    }
+
+    .theater {
+        min-height: 350px;
+    }
+
+    .theater-content h2 {
+        font-size: 27px;
+    }
+
+    .theater-content p {
         font-size: 12px;
     }
 
@@ -614,24 +1130,41 @@ footer {
         grid-template-columns: 1fr;
         gap: 30px;
     }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+
 }
 
-/* ==========================================
-   SMALL MOBILE
-========================================== */
+/* =========================
+   20. REDUCED MOTION
+========================= */
 
-@media (max-width: 380px) {
+@media (prefers-reduced-motion: reduce) {
 
-    .member-photo {
-        height: 350px;
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 
-    .member-info h3 {
-        font-size: 19px;
+    .reveal {
+        opacity: 1;
+        transform: none;
     }
 
-    .member-button {
-        padding: 12px 28px;
-        font-size: 14px;
-    }
 }

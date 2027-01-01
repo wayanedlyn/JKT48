@@ -1,195 +1,394 @@
-/* =========================
-   RESET
-========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ========================================
+   RESET DAN GLOBAL
+======================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f5f5f5;
-    color: #333;
-    line-height: 1.6;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff7fa;
+    color: #333;
+    line-height: 1.7;
+}
 
-/* =========================
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========================================
    HEADER
-========================= */
+======================================== */
+
 header {
-    background: linear-gradient(135deg, #111, #333);
+    background: linear-gradient(135deg, #ec2175, #c2185b);
     color: white;
     text-align: center;
-    padding: 35px 20px;
+    padding: 45px 20px;
+    box-shadow: 0 4px 15px rgba(194, 24, 91, 0.2);
 }
 
 header h1 {
-    font-size: 32px;
-    letter-spacing: 1px;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
 }
 
-
-/* =========================
+/* ========================================
    NAVIGATION
-========================= */
+======================================== */
+
 .nav-menu {
-    background: #e91e63;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
-    padding: 12px;
+    gap: 10px;
+    padding: 15px 20px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .nav-menu a {
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background: #ec2175;
     color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 18px;
-    border-radius: 5px;
-    transition: 0.3s;
+    transform: translateY(-2px);
 }
 
-.nav-menu a:hover {
-    background: white;
-    color: #e91e63;
-}
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
-
-/* =========================
-   MAIN
-========================= */
 main {
     width: 90%;
     max-width: 1200px;
     margin: 40px auto;
 }
 
-
-/* =========================
-   SECTION
-========================= */
-section {
-    margin-bottom: 50px;
+main section {
+    margin-bottom: 55px;
 }
 
-section h2 {
+main section > h2 {
     text-align: center;
-    color: #e91e63;
-    font-size: 28px;
-    margin-bottom: 25px;
+    font-size: 27px;
+    font-weight: 800;
+    color: #c2185b;
+    margin-bottom: 30px;
     position: relative;
 }
 
-section h2::after {
+main section > h2::after {
     content: "";
     display: block;
-    width: 70px;
+    width: 75px;
     height: 4px;
-    background: #e91e63;
-    margin: 8px auto 0;
-    border-radius: 5px;
+    background: #ec2175;
+    margin: 10px auto 0;
+    border-radius: 10px;
 }
 
+/* ========================================
+   INTRODUCTION
+======================================== */
 
-/* =========================
-   INTRO
-========================= */
 .intro {
     background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #ec2175;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
 }
 
 .intro p {
+    color: #555;
+    font-size: 15px;
     text-align: justify;
-    font-size: 17px;
 }
 
+/* ========================================
+   CONTAINER KARTU KAPTEN
+======================================== */
 
-/* =========================
-   CARD CONTAINER
-========================= */
 .container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    margin-top: 25px;
 }
 
+/* ========================================
+   KARTU KAPTEN DAN WAKIL KAPTEN
+======================================== */
 
-/* =========================
-   CARD
-========================= */
 .card {
+    position: relative;
     background: white;
-    border-radius: 15px;
-    overflow: hidden;
+    padding: 20px;
+    border-radius: 16px;
     text-align: center;
-    padding-bottom: 20px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
-    transition: 0.3s ease;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    border: 1px solid #f5dce6;
+    transition: all 0.3s ease;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 12px 28px rgba(236, 33, 117, 0.15);
+    border-color: #ec2175;
 }
 
 .card img {
     width: 100%;
-    height: 400px;
+    height: 280px;
     object-fit: cover;
-    display: block;
+    object-position: center top;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    background: #ffeaf2;
 }
 
 .card h3 {
-    color: #e91e63;
-    font-size: 20px;
-    margin: 18px 15px 10px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #c2185b;
+    margin-bottom: 10px;
 }
 
 .card p {
-    font-size: 14px;
-    margin: 7px 15px;
-    color: #555;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
 }
 
+.card p.duration {
+    margin-top: 15px;
+    padding: 9px;
+    background: #fff0f6;
+    color: #c2185b;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
 
-/* =========================
-   PLACEHOLDER
-========================= */
+/* ========================================
+   LABEL KAPTEN
+======================================== */
+
+.captain-label {
+    display: inline-block;
+    background: linear-gradient(135deg, #f5a623, #e67e22);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 13px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(230, 126, 34, 0.2);
+}
+
+.captain-label.second-youngest {
+    background: linear-gradient(135deg, #ec2175, #a51653);
+}
+
+/* ========================================
+   PLACEHOLDER KAPTEN / WAKIL
+======================================== */
+
 .placeholder {
-    padding: 35px 20px;
-    min-height: 250px;
+    min-height: 320px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 25px 15px;
+    background: #fff5f9;
+    border: 2px dashed #f1a4c2;
+    border-radius: 12px;
 }
 
 .placeholder h3 {
+    color: #c2185b;
+    font-size: 18px;
     margin-bottom: 15px;
 }
 
+.placeholder p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 12px;
+    text-align: center;
+}
 
-/* =========================
-   DESCRIPTION
-========================= */
+/* ========================================
+   KAPTEN TEAM LOVE DREAM PASSION
+======================================== */
+
+.captain-section {
+    padding: 40px 0;
+}
+
+.captain-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-top: -15px;
+    margin-bottom: 30px;
+}
+
+.captain-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.captain-card {
+    background: white;
+    padding: 22px;
+    border-radius: 17px;
+    text-align: center;
+    border: 1px solid #f1e0e8;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+.captain-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.captain-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    margin: 18px 0;
+    background: #fff0f6;
+}
+
+.captain-card h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.captain-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Label Team */
+
+.team-badge {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 25px;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Team Love */
+
+.captain-card.love {
+    border-top: 5px solid #ec2175;
+}
+
+.love .team-badge {
+    background: #ec2175;
+}
+
+.love h3 {
+    color: #ec2175;
+}
+
+/* Team Dream */
+
+.captain-card.dream {
+    border-top: 5px solid #8054c7;
+}
+
+.dream .team-badge {
+    background: #8054c7;
+}
+
+.dream h3 {
+    color: #8054c7;
+}
+
+/* Team Passion */
+
+.captain-card.passion {
+    border-top: 5px solid #e34b4b;
+}
+
+.passion .team-badge {
+    background: #e34b4b;
+}
+
+.passion h3 {
+    color: #e34b4b;
+}
+
+/* ========================================
+   TUGAS KAPTEN DAN WAKIL KAPTEN
+======================================== */
+
 .description {
     background: white;
     padding: 30px;
     border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.description h2 {
+    color: #c2185b;
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.description h2::after {
+    display: none;
 }
 
 .description p {
+    color: #555;
+    font-size: 14px;
     text-align: justify;
     margin-bottom: 20px;
-    font-size: 16px;
 }
 
 .description ol {
@@ -197,120 +396,202 @@ section h2::after {
 }
 
 .description li {
-    margin-bottom: 15px;
+    color: #555;
+    font-size: 14px;
+    padding: 9px 0;
     padding-left: 5px;
 }
 
-.description strong {
-    color: #e91e63;
+.description li strong {
+    color: #c2185b;
 }
 
-.captain-label {
-    display: inline-block;
-    background: #ffcc00;
-    color: #000;
-    font-weight: bold;
-    padding: 6px 12px;
-    border-radius: 20px;
-    margin-bottom: 10px;
-    font-size: 13px;
+/* ========================================
+   WAKIL KAPTEN
+======================================== */
+
+.vice-captain-card {
+    border-top: 5px solid #8054c7;
 }
-.second-youngest {
-    display: inline-block;
-    background: #e5e5e5;
-    color: #333;
-    font-weight: bold;
-    padding: 6px 12px;
-    border-radius: 20px;
-    margin-bottom: 10px;
-    font-size: 13px;
+
+.vice-captain-card h3 {
+    color: #8054c7;
 }
-/* =========================
+
+.vice-captain-card p.duration {
+    background: #f4efff;
+    color: #8054c7;
+}
+
+/* ========================================
    FOOTER
-========================= */
+======================================== */
+
 footer {
-    background: #111;
+    background: linear-gradient(135deg, #c2185b, #ec2175);
     color: white;
+    padding: 40px 20px;
     margin-top: 60px;
-    padding: 35px 20px;
-    text-align: center;
 }
 
 .footer-content {
-    max-width: 900px;
+    max-width: 1000px;
     margin: auto;
+    text-align: center;
 }
 
 .footer-content h3 {
-    color: #e91e63;
     font-size: 24px;
+    font-weight: 800;
     margin-bottom: 12px;
 }
 
 .footer-content p {
-    color: #ccc;
-    margin: 8px 0;
-    font-size: 14px;
+    font-size: 13px;
+    color: #ffe5ef;
+    margin-bottom: 12px;
 }
 
+/* ========================================
+   RESPONSIVE TABLET
+======================================== */
 
-/* =========================
-   RESPONSIVE - TABLET
-========================= */
-@media (max-width: 900px) {
-
-    .container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    header h1 {
-        font-size: 27px;
-    }
-
-}
-
-
-/* =========================
-   RESPONSIVE - HP
-========================= */
-@media (max-width: 600px) {
-
-    header {
-        padding: 25px 15px;
-    }
-
-    header h1 {
-        font-size: 22px;
-    }
-
-    .nav-menu {
-        flex-direction: column;
-    }
-
-    .nav-menu a {
-        width: 100%;
-        text-align: center;
-    }
+@media (max-width: 1024px) {
 
     main {
         width: 94%;
+    }
+
+    .container,
+    .captain-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .nav-menu {
+        gap: 5px;
+        padding: 12px 8px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+        padding: 8px 11px;
+    }
+
+    main {
+        width: 92%;
         margin: 25px auto;
     }
 
-    .container {
+    main section {
+        margin-bottom: 40px;
+    }
+
+    main section > h2 {
+        font-size: 22px;
+    }
+
+    .container,
+    .captain-container {
         grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 18px;
     }
 
     .card img {
+        height: 320px;
+    }
+
+    .captain-card img {
         height: 350px;
     }
 
-    section h2 {
-        font-size: 24px;
+    .intro,
+    .description {
+        padding: 22px;
     }
 
-    .description {
-        padding: 20px;
+    .intro p,
+    .description p,
+    .description li {
+        font-size: 13px;
+    }
+
+    .description h2 {
+        font-size: 21px;
+    }
+
+    .placeholder {
+        min-height: 250px;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+
+    .footer-content h3 {
+        font-size: 21px;
+    }
+
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card,
+.captain-card,
+.intro,
+.description {
+    animation: fadeInUp 0.6s ease both;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 
 }
