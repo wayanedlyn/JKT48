@@ -1,6 +1,7 @@
-/* =========================================
-   RESET
-========================================= */
+
+/* ========================================
+   GLOBAL STYLE
+======================================== */
 
 * {
     margin: 0;
@@ -14,548 +15,401 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #fdf2f8, #eef2ff);
-    color: #222;
-    min-height: 100vh;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
 }
 
-
-/* =========================================
+/* ========================================
    NAVIGATION
-========================================= */
+======================================== */
 
 .nav-menu {
+    width: 100%;
+    min-height: 65px;
+    background: linear-gradient(135deg, #a50000, #e60012);
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 8px;
-
-    padding: 15px 20px;
-
-    background: #111827;
-
+    padding: 12px 20px;
     position: sticky;
     top: 0;
     z-index: 1000;
-
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
 }
 
 .nav-menu a {
-    color: #ffffff;
+    color: white;
     text-decoration: none;
-
-    padding: 9px 13px;
-
-    border-radius: 8px;
-
-    font-size: 14px;
-    font-weight: 500;
-
-    transition: all 0.3s ease;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 13px;
+    border-radius: 5px;
+    transition: 0.3s ease;
 }
 
 .nav-menu a:hover {
-    background: #ec4899;
+    background-color: white;
+    color: #c40000;
     transform: translateY(-2px);
 }
 
-
-/* =========================================
+/* ========================================
    HEADER
-========================================= */
+======================================== */
 
 header {
+    width: 100%;
+    min-height: 230px;
+    background:
+        linear-gradient(
+            rgba(130, 0, 0, 0.85),
+            rgba(210, 0, 20, 0.85)
+        );
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 50px 20px 20px;
+    padding: 40px 20px;
+    border-bottom: 5px solid #a50000;
 }
 
 header h1 {
-    font-size: 40px;
-    color: #111827;
-    font-weight: 700;
+    color: white;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
 }
 
-
-/* =========================================
-   BIRTHDAY INTRO
-========================================= */
+/* ========================================
+   INTRODUCTION
+======================================== */
 
 .birthday {
     text-align: center;
-    padding: 10px 20px 40px;
+    padding: 40px 20px 25px;
 }
 
 .birthday h2 {
     font-size: 30px;
-    color: #ec4899;
-
+    color: #c00000;
     margin-bottom: 8px;
+    font-weight: bold;
 }
 
 .birthday p {
-    color: #6b7280;
-    font-size: 16px;
+    font-size: 15px;
+    color: #777;
 }
 
-
-/* =========================================
-   BIRTHDAY LIST
-========================================= */
+/* ========================================
+   BIRTHDAY LIST CONTAINER
+======================================== */
 
 .birthday-list {
     width: 92%;
-    max-width: 1400px;
-
-    margin: 0 auto;
-
-    padding-bottom: 60px;
+    max-width: 1250px;
+    margin: 20px auto 60px;
 }
 
-
-/* =========================================
-   MONTH
-========================================= */
+/* ========================================
+   MONTH SECTION
+======================================== */
 
 .birthday-item {
-    margin-bottom: 60px;
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+    border: 1px solid #eee;
 }
 
 .birthday-item h3 {
-    text-align: center;
-
-    font-size: 27px;
-    color: #111827;
-
-    margin-bottom: 25px;
+    font-size: 24px;
+    color: #c00000;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #e60012;
+    position: relative;
 }
 
-.birthday-item h3::after {
-    content: "";
-
-    display: block;
-
-    width: 65px;
-    height: 4px;
-
-    margin: 9px auto 0;
-
-    background: #ec4899;
-
-    border-radius: 20px;
+.birthday-item h3::before {
+    content: "♥";
+    margin-right: 10px;
+    color: #e60012;
 }
 
-
-/* =========================================
+/* ========================================
    MEMBER GRID
-========================================= */
+======================================== */
 
 .card-member {
     display: grid;
-
-    grid-template-columns: repeat(4, 1fr);
-
-    gap: 24px;
-
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
     align-items: stretch;
 }
 
-
-/* =========================================
+/* ========================================
    MEMBER CARD
-========================================= */
+======================================== */
 
 .member {
     position: relative;
-
-    background: #ffffff;
-
-    border-radius: 18px;
-
-    padding: 18px;
-
+    background-color: #fff;
+    border: 1px solid #e7e7e7;
+    border-radius: 12px;
+    padding: 15px;
     text-align: center;
-
-    box-shadow:
-        0 6px 20px rgba(0, 0, 0, 0.08);
-
     overflow: hidden;
-
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-
-    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
 }
 
 .member:hover {
-    transform: translateY(-7px);
-
-    box-shadow:
-        0 15px 30px rgba(0, 0, 0, 0.15);
-
-    border-color: #fbcfe8;
+    transform: translateY(-6px);
+    border-color: #e60012;
+    box-shadow: 0 8px 22px rgba(180, 0, 0, 0.15);
 }
 
-
-/* =========================================
+/* ========================================
    MEMBER IMAGE
-========================================= */
+======================================== */
 
 .member img {
     width: 100%;
-    height: 280px;
-
+    height: 270px;
     object-fit: cover;
-
-    display: block;
-
-    border-radius: 14px;
-
+    object-position: center top;
+    border-radius: 8px;
     margin-bottom: 15px;
-
-    background: #f3f4f6;
-
-    transition: transform 0.3s ease;
+    background-color: #eee;
+    transition: transform 0.4s ease;
 }
 
 .member:hover img {
-    transform: scale(1.02);
+    transform: scale(1.03);
 }
 
-
-/* =========================================
+/* ========================================
    MEMBER NAME
-========================================= */
+======================================== */
 
 .member h4 {
-    color: #111827;
-
-    font-size: 18px;
-
-    line-height: 1.4;
-
+    width: 100%;
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
     margin-bottom: 10px;
-}
-
-
-/* =========================================
-   MEMBER DESCRIPTION
-========================================= */
-
-.member p {
-    color: #6b7280;
-
-    font-size: 14px;
-
     line-height: 1.5;
 }
 
+/* ========================================
+   MEMBER INFORMATION
+======================================== */
 
-/* =========================================
-   STATUS
-========================================= */
+.member p {
+    width: 100%;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+.member p[id^="umur-"] {
+    color: #c00000;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.member p[id^="birthday-"] {
+    color: #333;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #fff0f0;
+    border-radius: 5px;
+    padding: 7px;
+    margin-top: 5px;
+}
+
+/* ========================================
+   STATUS BADGES
+======================================== */
 
 .status {
     display: inline-block;
-
-    padding: 6px 11px;
-
+    position: relative;
+    z-index: 2;
     margin-bottom: 10px;
-
+    padding: 6px 12px;
     border-radius: 20px;
-
-    font-size: 11px;
-
+    font-size: 10px;
     font-weight: bold;
-
-    letter-spacing: 0.4px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
-
 
 /* TRAINEE */
 
 .status.trainee {
-    background: #fff3cd;
-    color: #856404;
+    background-color: #fff0c2;
+    color: #946000;
+    border: 1px solid #e8c45d;
 }
-
 
 /* HIATUS */
 
 .status.hiatus {
-    background: #e0e7ff;
-    color: #3730a3;
+    background-color: #e8e8e8;
+    color: #555;
+    border: 1px solid #ccc;
 }
 
+/* EX-MEMBER */
+
+.status.graduate {
+    background-color: #ffe0e0;
+    color: #b00000;
+    border: 1px solid #e9aaaa;
+}
 
 /* CAPTAIN */
 
 .status.captain {
-    background: #fce7f3;
-    color: #be185d;
+    background-color: #ffe4a8;
+    color: #805000;
+    border: 1px solid #e2b44d;
 }
 
-
-/* GRADUATE */
-
-.status.graduate {
-    background: #fee2e2;
-    color: #b91c1c;
-}
-
-
-/* GRADUATE SOON */
-
-.status.graduate-soon {
-    background: #fef3c7;
-    color: #92400e;
-}
-
-
-/* =========================================
+/* ========================================
    CAPTAIN LABEL
-========================================= */
+======================================== */
 
 .captain-label {
-    display: block;
-
-    margin-top: 5px;
-    margin-bottom: 8px;
-
-    font-size: 11px;
-
+    display: inline-block;
+    color: #b00000;
+    background-color: #fff0f0;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 10px;
     font-weight: bold;
-
-    color: #777;
-
-    text-transform: uppercase;
-}
-
-
-/* =========================================
-   NAYLA - JAPAN SPECIAL CARD
-========================================= */
-
-.nayla-special {
-    position: relative;
-
-    background:
-        linear-gradient(
-            145deg,
-            #ffffff,
-            #fff5f8
-        );
-
-    border: 2px solid #f3b6c8;
-
-    box-shadow:
-        0 8px 25px rgba(230, 120, 150, 0.18);
-}
-
-
-/* Japanese flag style */
-
-.nayla-special::before {
-    content: "";
-
-    position: absolute;
-
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 5px;
-
-    background:
-        linear-gradient(
-            90deg,
-            #ffffff 0%,
-            #ffffff 35%,
-            #d91c3c 35%,
-            #d91c3c 65%,
-            #ffffff 65%,
-            #ffffff 100%
-        );
-}
-
-
-/* Nayla image */
-
-.nayla-special img {
-    width: 100%;
-    height: 280px;
-
-    object-fit: cover;
-
-    border-radius: 14px;
-
-    display: block;
-
-    margin-bottom: 15px;
-}
-
-
-/* Nayla name */
-
-.nayla-special h4 {
-    color: #b91c3c;
-
-    font-size: 18px;
-
-    line-height: 1.4;
-
     margin-bottom: 10px;
 }
 
+/* ========================================
+   NAYLA SPECIAL CARD
+======================================== */
 
-/* Japan badge */
+.nayla-special {
+    border: 2px solid #e6b5b5;
+    background: linear-gradient(
+        180deg,
+        #fffafa,
+        #ffffff
+    );
+}
 
-.nayla-special .jp-badge {
+.jp-badge {
     display: inline-block;
-
-    background: #fff0f3;
-
-    color: #b91c3c !important;
-
-    border: 1px solid #f3b6c8;
-
+    width: auto !important;
+    color: #a00000 !important;
+    background-color: #ffeaea;
     border-radius: 20px;
-
-    padding: 6px 12px;
-
-    margin: 3px 0 8px;
-
-    font-size: 13px !important;
-
+    padding: 5px 12px;
     font-weight: bold;
+    margin-bottom: 5px;
 }
 
-
-/* Japanese name */
-
-.nayla-special .jp-name {
-    color: #444 !important;
-
-    font-size: 18px !important;
-
+.member .jp-name {
+    color: #b00000;
+    font-size: 14px;
     font-weight: bold;
-
-    letter-spacing: 1px;
-
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
+/* ========================================
+   EMPTY BIRTHDAY INFORMATION
+======================================== */
 
-/* Nayla hover */
-
-.nayla-special:hover {
-    transform: translateY(-8px);
-
-    border-color: #d91c3c;
-
-    box-shadow:
-        0 15px 32px rgba(217, 28, 60, 0.22);
+.card-member > p {
+    width: 100%;
+    text-align: center;
+    color: #888;
+    background-color: #fafafa;
+    border: 1px dashed #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    font-size: 14px;
 }
 
+/* ========================================
+   FOOTER
+======================================== */
 
-/* =========================================
-   JAVASCRIPT AGE / BIRTHDAY
-========================================= */
-
-[id^="umur-"] {
-    color: #ec4899 !important;
-
-    font-weight: bold;
-
-    margin-top: 5px;
+footer {
+    background: linear-gradient(135deg, #a50000, #d60012);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
 }
 
-[id^="birthday-"] {
-    color: #555 !important;
-
-    font-weight: bold;
+footer p {
+    font-size: 13px;
+    margin: 5px 0;
 }
 
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
 
-/* =========================================
-   EMPTY IMAGE
-========================================= */
+@media screen and (max-width: 1024px) {
 
-.member img[src=""] {
-    min-height: 280px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #f3f4f6,
-            #e5e7eb
-        );
-}
-
-
-/* =========================================
-   RESPONSIVE - TABLET BESAR
-========================================= */
-
-@media (max-width: 1100px) {
+    .birthday-list {
+        width: 95%;
+    }
 
     .card-member {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
     }
 
     .member img {
-        height: 270px;
+        height: 250px;
     }
-
-}
-
-
-/* =========================================
-   RESPONSIVE - TABLET
-========================================= */
-
-@media (max-width: 800px) {
 
     header h1 {
         font-size: 32px;
     }
+}
 
-    .birthday h2 {
-        font-size: 26px;
-    }
+/* ========================================
+   SMALL TABLET
+======================================== */
 
-    .card-member {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .member img {
-        height: 300px;
-    }
+@media screen and (max-width: 768px) {
 
     .nav-menu {
         gap: 5px;
+        padding: 10px;
     }
 
     .nav-menu a {
-        font-size: 13px;
-
+        font-size: 12px;
         padding: 8px 10px;
     }
 
-}
-
-
-/* =========================================
-   RESPONSIVE - HP
-========================================= */
-
-@media (max-width: 550px) {
-
     header {
-        padding: 35px 15px 20px;
+        min-height: 180px;
     }
 
     header h1 {
@@ -563,86 +417,135 @@ header h1 {
     }
 
     .birthday h2 {
+        font-size: 25px;
+    }
+
+    .birthday-item {
+        padding: 18px;
+    }
+
+    .card-member {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .member img {
+        height: 240px;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+    .nav-menu {
+        position: relative;
+        padding: 10px 5px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+        padding: 7px 9px;
+    }
+
+    header {
+        min-height: 150px;
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .birthday {
+        padding: 30px 15px 15px;
+    }
+
+    .birthday h2 {
         font-size: 23px;
     }
 
     .birthday p {
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .birthday-list {
         width: 94%;
+        margin-top: 15px;
     }
 
     .birthday-item {
-        margin-bottom: 45px;
+        padding: 13px;
+        margin-bottom: 22px;
+        border-radius: 9px;
     }
 
     .birthday-item h3 {
-        font-size: 23px;
+        font-size: 20px;
+        margin-bottom: 15px;
     }
 
     .card-member {
-        grid-template-columns: 1fr;
-
-        gap: 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
     }
 
     .member {
-        padding: 15px;
+        padding: 8px;
+        border-radius: 8px;
     }
 
     .member img {
-        height: auto;
-
-        max-height: 430px;
+        height: 170px;
+        border-radius: 6px;
+        margin-bottom: 10px;
     }
 
     .member h4 {
-        font-size: 17px;
+        font-size: 12px;
     }
 
-    .nayla-special .jp-name {
-        font-size: 17px !important;
+    .member p {
+        font-size: 10px;
     }
 
-    .nayla-special .jp-badge {
-        font-size: 12px !important;
+    .member p[id^="birthday-"] {
+        font-size: 10px;
+        padding: 5px;
     }
 
+    .status {
+        font-size: 8px;
+        padding: 5px 7px;
+    }
+
+    .captain-label {
+        font-size: 8px;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
 }
 
+/* ========================================
+   VERY SMALL MOBILE
+======================================== */
 
-/* =========================================
-   RESPONSIVE - HP KECIL
-========================================= */
+@media screen and (max-width: 350px) {
 
-@media (max-width: 380px) {
-
-    .nav-menu {
-        padding: 10px;
-    }
-
-    .nav-menu a {
-        font-size: 12px;
-
-        padding: 7px 8px;
-    }
-
-    header h1 {
-        font-size: 23px;
-    }
-
-    .birthday h2 {
-        font-size: 21px;
-    }
-
-    .birthday-item h3 {
-        font-size: 21px;
+    .card-member {
+        grid-template-columns: 1fr;
     }
 
     .member img {
-        max-height: 350px;
+        height: 250px;
+    }
+
+    header h1 {
+        font-size: 19px;
     }
 
 }

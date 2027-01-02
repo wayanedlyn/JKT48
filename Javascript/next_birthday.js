@@ -1,278 +1,264 @@
-// ==========================================
-// NEXT BIRTHDAY JKT48 - OTOMATIS
-// ==========================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Nama bulan Indonesia
-    const bulanIndonesia = {
-        Januari: 0,
-        Februari: 1,
-        Maret: 2,
-        April: 3,
-        Mei: 4,
-        Juni: 5,
-        Juli: 6,
-        Agustus: 7,
-        September: 8,
-        Oktober: 9,
-        November: 10,
-        Desember: 11
-    };
+    // =====================================
+    // TANGGAL SEKARANG
+    // =====================================
 
+    const hariIni = new Date();
 
-    // ==========================================
-    // AMBIL SEMUA CARD MEMBER
-    // ==========================================
+    const tanggalSekarang = new Date(
+        hariIni.getFullYear(),
+        hariIni.getMonth(),
+        hariIni.getDate()
+    );
 
-    const memberCards = document.querySelectorAll(".member");
+    // =====================================
+    // DATA ULANG TAHUN MEMBER JKT48
+    // Bulan: Januari = 0, Desember = 11
+    // =====================================
 
+    const daftarMember = [
 
-    // ==========================================
-    // PROSES SETIAP MEMBER
-    // ==========================================
+        // JANUARI
+        { id: "marsha", tanggal: 9, bulan: 0, tahun: 2006 },
+        { id: "greesel", tanggal: 10, bulan: 0, tahun: 2006 },
+        { id: "ribka", tanggal: 13, bulan: 0, tahun: 2009 },
+        { id: "feni", tanggal: 16, bulan: 0, tahun: 1999 },
+        { id: "levi", tanggal: 24, bulan: 0, tahun: 2009 },
 
-    memberCards.forEach(function (member) {
+        // FEBRUARI
+        { id: "carissa", tanggal: 2, bulan: 1, tahun: 2012 },
+        { id: "fiony", tanggal: 4, bulan: 1, tahun: 2002 },
+        { id: "freya", tanggal: 13, bulan: 1, tahun: 2006 },
+        { id: "trisha", tanggal: 16, bulan: 1, tahun: 2011 },
+        { id: "intan", tanggal: 24, bulan: 1, tahun: 2006 },
+        { id: "olla", tanggal: 26, bulan: 1, tahun: 2005 },
 
-        // Cari paragraf yang berisi "Tanggal Lahir"
-        const semuaParagraf = member.querySelectorAll("p");
+        // MARET
+        { id: "bella", tanggal: 2, bulan: 2, tahun: 2011 },
+        { id: "kimmy", tanggal: 7, bulan: 2, tahun: 2010 },
+        { id: "putry", tanggal: 12, bulan: 2, tahun: 2011 },
+        { id: "indah", tanggal: 20, bulan: 2, tahun: 2001 },
 
-        let tanggalLahirText = null;
+        // APRIL
+        { id: "rilly", tanggal: 1, bulan: 3, tahun: 2010 },
+        { id: "elin", tanggal: 9, bulan: 3, tahun: 2007 },
+        { id: "michie", tanggal: 22, bulan: 3, tahun: 2009 },
 
-        semuaParagraf.forEach(function (p) {
+        // MEI
+        { id: "cathy", tanggal: 28, bulan: 4, tahun: 2009 },
 
-            if (p.textContent.includes("Tanggal Lahir")) {
-                tanggalLahirText = p.textContent;
-            }
+        // JUNI
+        { id: "eli", tanggal: 15, bulan: 5, tahun: 2000 },
+        { id: "nayla", tanggal: 18, bulan: 5, tahun: 2007 },
+        { id: "gendis", tanggal: 23, bulan: 5, tahun: 2010 },
+        { id: "gita", tanggal: 30, bulan: 5, tahun: 2001 },
 
-        });
+        // JULI
+        { id: "giaa", tanggal: 1, bulan: 6, tahun: 2008 },
+        { id: "ekin", tanggal: 9, bulan: 6, tahun: 2009 },
+        { id: "muthe", tanggal: 12, bulan: 6, tahun: 2004 },
+        { id: "auwia", tanggal: 14, bulan: 6, tahun: 2007 },
+        { id: "oniel", tanggal: 26, bulan: 6, tahun: 2002 },
+        { id: "kathrina", tanggal: 26, bulan: 6, tahun: 2006 },
+        { id: "fritzy", tanggal: 28, bulan: 6, tahun: 2008 },
 
+        // AGUSTUS
+        { id: "aralie", tanggal: 6, bulan: 7, tahun: 2008 },
+        { id: "virgi", tanggal: 6, bulan: 7, tahun: 2010 },
+        { id: "ella", tanggal: 7, bulan: 7, tahun: 2006 },
+        { id: "maira", tanggal: 13, bulan: 7, tahun: 2011 },
+        { id: "fahira", tanggal: 13, bulan: 7, tahun: 2012 },
+        { id: "erine", tanggal: 21, bulan: 7, tahun: 2007 },
+        { id: "alya", tanggal: 26, bulan: 7, tahun: 2006 },
+        { id: "heidi", tanggal: 27, bulan: 7, tahun: 2008 },
+        { id: "gracia", tanggal: 30, bulan: 7, tahun: 1999 },
+        { id: "rara", tanggal: 30, bulan: 7, tahun: 2010 },
 
-        // Kalau tidak ditemukan tanggal lahir
-        if (!tanggalLahirText) {
-            return;
+        // SEPTEMBER
+        { id: "delynn", tanggal: 1, bulan: 8, tahun: 2007 },
+        { id: "nala", tanggal: 1, bulan: 8, tahun: 2008 },
+        { id: "lyn", tanggal: 13, bulan: 8, tahun: null },
+        { id: "lana", tanggal: 14, bulan: 8, tahun: null },
+        { id: "jessi", tanggal: 23, bulan: 8, tahun: 2005 },
+
+        // OKTOBER
+        { id: "nachia", tanggal: 16, bulan: 9, tahun: 2009 },
+        { id: "anin", tanggal: 18, bulan: 9, tahun: 2005 },
+
+        // NOVEMBER
+        { id: "oline", tanggal: 3, bulan: 10, tahun: null },
+        { id: "jemima", tanggal: 9, bulan: 10, tahun: null },
+        { id: "raisha", tanggal: 11, bulan: 10, tahun: null },
+        { id: "cynthia", tanggal: 22, bulan: 10, tahun: null },
+
+        // DESEMBER
+        { id: "sona", tanggal: 1, bulan: 11, tahun: 2011 },
+        { id: "maxine", tanggal: 2, bulan: 11, tahun: 2011 },
+        { id: "christy", tanggal: 5, bulan: 11, tahun: 2005 },
+        { id: "mikaela", tanggal: 15, bulan: 11, tahun: 2007 },
+        { id: "dena", tanggal: 16, bulan: 11, tahun: 2005 },
+        { id: "desy", tanggal: 16, bulan: 11, tahun: 2005 }
+
+    ];
+
+    // =====================================
+    // NAMA BULAN
+    // =====================================
+
+    const namaBulan = [
+        "Januari",
+        "Februari",
+        "Maret",
+        "April",
+        "Mei",
+        "Juni",
+        "Juli",
+        "Agustus",
+        "September",
+        "Oktober",
+        "November",
+        "Desember"
+    ];
+
+    // =====================================
+    // FORMAT TANGGAL
+    // =====================================
+
+    function formatTanggal(tanggal, bulan, tahun) {
+        return `${tanggal} ${namaBulan[bulan]} ${tahun}`;
+    }
+
+    // =====================================
+    // HITUNG UMUR MEMBER
+    // =====================================
+
+    function hitungUmur(tanggal, bulan, tahunLahir) {
+
+        let umur = tanggalSekarang.getFullYear() - tahunLahir;
+
+        const ulangTahunTahunIni = new Date(
+            tanggalSekarang.getFullYear(),
+            bulan,
+            tanggal
+        );
+
+        if (tanggalSekarang < ulangTahunTahunIni) {
+            umur--;
         }
 
+        return umur;
+    }
 
-        // ==========================================
-        // AMBIL DATA TANGGAL
-        // ==========================================
+    // =====================================
+    // HITUNG ULANG TAHUN BERIKUTNYA
+    // =====================================
 
-        /*
-            Contoh:
+    function hitungUlangTahun(tanggal, bulan) {
 
-            Tanggal Lahir: 9 Januari 2006
+        let tahun = tanggalSekarang.getFullYear();
 
-            menjadi:
+        let ulangTahun = new Date(
+            tahun,
+            bulan,
+            tanggal
+        );
 
-            hari = 9
-            bulan = Januari
-            tahun = 2006
-        */
+        if (ulangTahun < tanggalSekarang) {
 
-        const polaTanggal =
-            /Tanggal Lahir:\s*(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?/;
+            tahun++;
 
-        const hasil =
-            tanggalLahirText.match(polaTanggal);
-
-
-        if (!hasil) {
-            return;
-        }
-
-
-        const hari =
-            parseInt(hasil[1]);
-
-        const namaBulan =
-            hasil[2];
-
-        const tahun =
-            hasil[3] ? parseInt(hasil[3]) : null;
-
-
-        const bulan =
-            bulanIndonesia[namaBulan];
-
-
-        // Kalau bulan tidak dikenali
-        if (bulan === undefined) {
-            return;
-        }
-
-
-        // ==========================================
-        // TANGGAL SEKARANG
-        // ==========================================
-
-        const sekarang = new Date();
-
-        const hariIni =
-            new Date(
-                sekarang.getFullYear(),
-                sekarang.getMonth(),
-                sekarang.getDate()
-            );
-
-
-        // ==========================================
-        // BUAT TANGGAL ULANG TAHUN
-        // ==========================================
-
-        let ulangTahun =
-            new Date(
-                sekarang.getFullYear(),
+            ulangTahun = new Date(
+                tahun,
                 bulan,
-                hari
+                tanggal
             );
 
-
-        // Jika ulang tahun tahun ini sudah lewat
-        if (ulangTahun < hariIni) {
-
-            ulangTahun =
-                new Date(
-                    sekarang.getFullYear() + 1,
-                    bulan,
-                    hari
-                );
         }
 
+        return {
+            tanggal: ulangTahun,
+            tahun: tahun
+        };
+    }
 
-        // ==========================================
-        // HITUNG SELISIH HARI
-        // ==========================================
+    // =====================================
+    // HITUNG SELISIH HARI
+    // =====================================
+
+    function hitungSelisihHari(tanggalTujuan) {
 
         const selisih =
-            ulangTahun.getTime() -
-            hariIni.getTime();
+            tanggalTujuan.getTime() - tanggalSekarang.getTime();
 
-        const jumlahHari =
-            Math.round(
-                selisih / (1000 * 60 * 60 * 24)
+        return Math.round(
+            selisih / (1000 * 60 * 60 * 24)
+        );
+
+    }
+
+    // =====================================
+    // TAMPILKAN DATA KE HTML
+    // =====================================
+
+    daftarMember.forEach(function (member) {
+
+        const elemenUmur = document.getElementById(
+            `umur-${member.id}`
+        );
+
+        const elemenBirthday = document.getElementById(
+            `birthday-${member.id}`
+        );
+
+        // ---------------------------------
+        // MENAMPILKAN UMUR
+        // ---------------------------------
+
+        if (elemenUmur && member.tahun !== null) {
+
+            const umur = hitungUmur(
+                member.tanggal,
+                member.bulan,
+                member.tahun
             );
 
+            elemenUmur.textContent = `Umur: ${umur} tahun`;
 
-        // ==========================================
-        // BUAT ELEMENT UMUR
-        // ==========================================
+        }
 
-        let umurElement =
-            member.querySelector(".umur");
+        // ---------------------------------
+        // MENAMPILKAN HITUNG MUNDUR
+        // ---------------------------------
 
-        if (!umurElement) {
+        if (elemenBirthday) {
 
-            umurElement =
-                document.createElement("p");
+            const ulangTahun = hitungUlangTahun(
+                member.tanggal,
+                member.bulan
+            );
 
-            umurElement.classList.add("umur");
+            const sisaHari = hitungSelisihHari(
+                ulangTahun.tanggal
+            );
 
-            // Masukkan setelah tanggal lahir
-            const tanggalElement =
-                Array.from(
-                    semuaParagraf
-                ).find(p =>
-                    p.textContent.includes("Tanggal Lahir")
-                );
+            if (sisaHari === 0) {
 
-            if (tanggalElement) {
+                elemenBirthday.textContent =
+                    "🎂 Selamat ulang tahun hari ini!";
 
-                tanggalElement.after(
-                    umurElement
-                );
+            } else {
+
+                elemenBirthday.textContent =
+                    `🎉 ${sisaHari} hari lagi menuju ulang tahun (${formatTanggal(
+                        member.tanggal,
+                        member.bulan,
+                        ulangTahun.tahun
+                    )})`;
+
             }
-        }
 
-
-        // ==========================================
-        // HITUNG UMUR
-        // ==========================================
-
-        if (tahun !== null) {
-
-            let umur =
-                sekarang.getFullYear() - tahun;
-
-
-            // Kalau ulang tahun tahun ini belum tiba
-            const ulangTahunTahunIni =
-                new Date(
-                    sekarang.getFullYear(),
-                    bulan,
-                    hari
-                );
-
-            if (ulangTahunTahunIni > hariIni) {
-                umur--;
-            }
-
-
-            umurElement.textContent =
-                `Umur: ${umur} tahun`;
-
-        } else {
-
-            // Untuk tanggal yang belum memiliki tahun
-            umurElement.textContent =
-                "Umur: Tahun lahir belum tersedia";
-        }
-
-
-        // ==========================================
-        // BUAT ELEMENT COUNTDOWN
-        // ==========================================
-
-        let birthdayElement =
-            member.querySelector(".birthday-countdown");
-
-
-        if (!birthdayElement) {
-
-            birthdayElement =
-                document.createElement("p");
-
-            birthdayElement.classList.add(
-                "birthday-countdown"
-            );
-
-            umurElement.after(
-                birthdayElement
-            );
-        }
-
-
-        // ==========================================
-        // TAMPILKAN COUNTDOWN
-        // ==========================================
-
-        if (jumlahHari === 0) {
-
-            birthdayElement.textContent =
-                "🎂 Hari ini ulang tahun!";
-
-            birthdayElement.className =
-                "birthday-countdown today";
-
-        }
-
-        else if (jumlahHari === 1) {
-
-            birthdayElement.textContent =
-                "🎉 Besok ulang tahun!";
-
-            birthdayElement.className =
-                "birthday-countdown tomorrow";
-
-        }
-
-        else {
-
-            birthdayElement.textContent =
-                `🎈 ${jumlahHari} hari lagi`;
-
-            birthdayElement.className =
-                "birthday-countdown";
         }
 
     });
